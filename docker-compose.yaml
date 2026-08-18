@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  # 1. Oracle Source Data Generator Service
+  oracle-data-generator:
+    build: .
+    command: python3 src/oracle_data_generator.py
+    volumes:
+      - ./data:/app/data
+
+  # 2. AWS Schema Conversion Tool (SCT) Service
+  aws-sct-converter:
+    build: .
+    command: python3 src/aws_sct_converter.py
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - oracle-data-generator
+
+  # 3. AWS Glue Migration Service
+  glue-migration-engine:
+    build: .
+    command: python3 src/glue_migration_job.py
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - aws-sct-converter
+
+  # 4. Data Reconciliation & Quality Validator
+  reconciliation-validator:
+    build: .
+    command: python3 src/validate_migration.py
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - glue-migration-engine

@@ -1,0 +1,1001 @@
+TXN_ID,CUSTOMER_ID,TXN_TIMESTAMP,AMOUNT_GBP,CURRENCY,MERCHANT_NAME,TXN_CATEGORY,NOTES_CLOB
+50001,1070,2026-04-22 15:01:00,1887.49,GBP,Netflix,Dining,Transaction authorized for customer 1070 at 15:01
+50002,1043,2026-08-04 14:58:00,621.18,GBP,Amazon UK,Electronics,Transaction authorized for customer 1043 at 14:58
+50003,1152,2026-05-25 21:01:00,409.44,GBP,Netflix,Entertainment,Transaction authorized for customer 1152 at 21:01
+50004,1119,2026-02-16 01:16:00,1840.21,GBP,Apple Store,Electronics,Transaction authorized for customer 1119 at 01:16
+50005,1084,2026-03-28 12:17:00,3647.87,GBP,Netflix,Travel,Transaction authorized for customer 1084 at 12:17
+50006,1021,2026-05-01 00:47:00,2617.33,GBP,British Airways,Entertainment,Transaction authorized for customer 1021 at 00:47
+50007,1167,2026-01-18 20:02:00,3658.65,GBP,Apple Store,Entertainment,Transaction authorized for customer 1167 at 20:02
+50008,1006,2026-06-09 04:15:00,614.36,GBP,Tesco,Utilities,Transaction authorized for customer 1006 at 04:15
+50009,1056,2026-04-30 22:16:00,3720.04,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1056 at 22:16
+50010,1156,2026-07-11 22:07:00,3772.85,GBP,Sainsbury's,Travel,Transaction authorized for customer 1156 at 22:07
+50011,1028,2026-05-29 00:59:00,1514.71,GBP,Netflix,Electronics,Transaction authorized for customer 1028 at 00:59
+50012,1184,2026-02-20 02:37:00,3350.25,GBP,Apple Store,Groceries,Transaction authorized for customer 1184 at 02:37
+50013,1179,2026-07-17 09:54:00,3319.45,GBP,Tesco,Utilities,Transaction authorized for customer 1179 at 09:54
+50014,1011,2026-03-30 17:27:00,3209.22,GBP,Tesco,Utilities,Transaction authorized for customer 1011 at 17:27
+50015,1166,2026-03-29 00:54:00,2038.73,GBP,Shell,Groceries,Transaction authorized for customer 1166 at 00:54
+50016,1111,2026-04-03 20:57:00,4019.66,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1111 at 20:57
+50017,1046,2026-07-07 16:41:00,1311.72,GBP,Shell,Electronics,Transaction authorized for customer 1046 at 16:41
+50018,1112,2026-07-31 23:37:00,1303.55,GBP,Apple Store,Groceries,Transaction authorized for customer 1112 at 23:37
+50019,1072,2026-04-26 07:48:00,2255.17,GBP,Netflix,Travel,Transaction authorized for customer 1072 at 07:48
+50020,1008,2026-05-07 10:11:00,2365.9,GBP,British Airways,Travel,Transaction authorized for customer 1008 at 10:11
+50021,1088,2026-03-13 19:44:00,4268.82,GBP,Amazon UK,Utilities,Transaction authorized for customer 1088 at 19:44
+50022,1049,2026-01-22 07:46:00,1972.66,GBP,Apple Store,Dining,Transaction authorized for customer 1049 at 07:46
+50023,1122,2026-06-15 22:31:00,2175.03,GBP,Amazon UK,Groceries,Transaction authorized for customer 1122 at 22:31
+50024,1076,2026-02-26 12:44:00,1181.92,GBP,British Airways,Electronics,Transaction authorized for customer 1076 at 12:44
+50025,1142,2026-05-16 11:27:00,4833.67,GBP,British Airways,Travel,Transaction authorized for customer 1142 at 11:27
+50026,1180,2026-04-27 08:19:00,1221.18,GBP,Tesco,Dining,Transaction authorized for customer 1180 at 08:19
+50027,1050,2026-03-22 03:47:00,2600.1,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1050 at 03:47
+50028,1056,2026-07-09 15:17:00,3514.93,GBP,Uber,Groceries,Transaction authorized for customer 1056 at 15:17
+50029,1050,2026-03-17 07:23:00,872.34,GBP,Amazon UK,Dining,Transaction authorized for customer 1050 at 07:23
+50030,1137,2026-02-02 08:02:00,4725.39,GBP,Uber,Dining,Transaction authorized for customer 1137 at 08:02
+50031,1033,2026-06-13 15:06:00,4233.01,GBP,Uber,Electronics,Transaction authorized for customer 1033 at 15:06
+50032,1123,2026-04-23 10:11:00,4682.75,GBP,Uber,Electronics,Transaction authorized for customer 1123 at 10:11
+50033,1030,2026-07-30 02:25:00,2386.24,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1030 at 02:25
+50034,1039,2026-07-27 18:19:00,415.41,GBP,Apple Store,Groceries,Transaction authorized for customer 1039 at 18:19
+50035,1143,2026-07-15 13:38:00,2892.22,GBP,Apple Store,Utilities,Transaction authorized for customer 1143 at 13:38
+50036,1098,2026-04-26 14:19:00,4172.16,GBP,Netflix,Travel,Transaction authorized for customer 1098 at 14:19
+50037,1146,2026-06-08 01:39:00,4656.63,GBP,Tesco,Entertainment,Transaction authorized for customer 1146 at 01:39
+50038,1161,2026-02-24 08:42:00,396.06,GBP,Apple Store,Entertainment,Transaction authorized for customer 1161 at 08:42
+50039,1142,2026-01-20 05:00:00,1982.79,GBP,Shell,Travel,Transaction authorized for customer 1142 at 05:00
+50040,1009,2026-03-01 09:45:00,1372.98,GBP,Shell,Groceries,Transaction authorized for customer 1009 at 09:45
+50041,1176,2026-03-01 08:50:00,3838.07,GBP,Apple Store,Electronics,Transaction authorized for customer 1176 at 08:50
+50042,1030,2026-05-20 07:41:00,724.73,GBP,Uber,Entertainment,Transaction authorized for customer 1030 at 07:41
+50043,1019,2026-01-16 05:50:00,1493.65,GBP,Uber,Electronics,Transaction authorized for customer 1019 at 05:50
+50044,1032,2026-04-30 22:19:00,3394.46,GBP,Uber,Utilities,Transaction authorized for customer 1032 at 22:19
+50045,1139,2026-05-07 14:05:00,2901.48,GBP,Netflix,Dining,Transaction authorized for customer 1139 at 14:05
+50046,1083,2026-06-04 08:01:00,445.21,GBP,Amazon UK,Dining,Transaction authorized for customer 1083 at 08:01
+50047,1069,2026-05-28 01:48:00,3668.51,GBP,Shell,Utilities,Transaction authorized for customer 1069 at 01:48
+50048,1167,2026-04-24 08:11:00,4835.19,GBP,Netflix,Dining,Transaction authorized for customer 1167 at 08:11
+50049,1126,2026-01-24 15:22:00,1981.97,GBP,British Airways,Dining,Transaction authorized for customer 1126 at 15:22
+50050,1027,2026-08-08 05:21:00,1997.95,GBP,Shell,Travel,Transaction authorized for customer 1027 at 05:21
+50051,1170,2026-04-13 17:02:00,2207.27,GBP,British Airways,Travel,Transaction authorized for customer 1170 at 17:02
+50052,1083,2026-01-30 12:55:00,2497.01,GBP,Amazon UK,Dining,Transaction authorized for customer 1083 at 12:55
+50053,1139,2026-04-29 13:03:00,911.81,GBP,British Airways,Utilities,Transaction authorized for customer 1139 at 13:03
+50054,1194,2026-05-08 20:28:00,3686.55,GBP,Apple Store,Travel,Transaction authorized for customer 1194 at 20:28
+50055,1141,2026-02-03 09:28:00,4272.4,GBP,Shell,Groceries,Transaction authorized for customer 1141 at 09:28
+50056,1008,2026-06-11 19:51:00,1162.49,GBP,Sainsbury's,Travel,Transaction authorized for customer 1008 at 19:51
+50057,1142,2026-01-04 17:26:00,454.33,GBP,Tesco,Electronics,Transaction authorized for customer 1142 at 17:26
+50058,1031,2026-06-15 04:31:00,4523.54,GBP,Uber,Utilities,Transaction authorized for customer 1031 at 04:31
+50059,1181,2026-03-11 13:53:00,2341.42,GBP,Shell,Entertainment,Transaction authorized for customer 1181 at 13:53
+50060,1117,2026-05-22 04:24:00,926.48,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1117 at 04:24
+50061,1071,2026-07-17 13:21:00,4531.27,GBP,Uber,Groceries,Transaction authorized for customer 1071 at 13:21
+50062,1073,2026-07-05 09:53:00,2847.68,GBP,Shell,Entertainment,Transaction authorized for customer 1073 at 09:53
+50063,1115,2026-05-18 15:22:00,1614.0,GBP,Netflix,Electronics,Transaction authorized for customer 1115 at 15:22
+50064,1083,2026-02-18 22:15:00,2774.29,GBP,Apple Store,Electronics,Transaction authorized for customer 1083 at 22:15
+50065,1012,2026-03-23 23:30:00,3421.09,GBP,Netflix,Electronics,Transaction authorized for customer 1012 at 23:30
+50066,1170,2026-07-22 20:09:00,2403.61,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1170 at 20:09
+50067,1129,2026-06-01 10:55:00,489.02,GBP,Shell,Groceries,Transaction authorized for customer 1129 at 10:55
+50068,1135,2026-04-27 00:46:00,701.29,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1135 at 00:46
+50069,1121,2026-07-20 08:21:00,3023.75,GBP,Netflix,Dining,Transaction authorized for customer 1121 at 08:21
+50070,1021,2026-08-07 10:54:00,3271.45,GBP,Netflix,Travel,Transaction authorized for customer 1021 at 10:54
+50071,1161,2026-07-03 15:55:00,2625.08,GBP,Tesco,Entertainment,Transaction authorized for customer 1161 at 15:55
+50072,1162,2026-06-25 09:14:00,3622.45,GBP,Netflix,Groceries,Transaction authorized for customer 1162 at 09:14
+50073,1195,2026-06-12 22:55:00,489.71,GBP,Sainsbury's,Dining,Transaction authorized for customer 1195 at 22:55
+50074,1077,2026-01-08 01:20:00,3861.81,GBP,Uber,Travel,Transaction authorized for customer 1077 at 01:20
+50075,1096,2026-04-21 04:15:00,2577.33,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1096 at 04:15
+50076,1045,2026-01-21 19:55:00,1856.88,GBP,Apple Store,Electronics,Transaction authorized for customer 1045 at 19:55
+50077,1150,2026-02-06 07:29:00,3094.74,GBP,Shell,Travel,Transaction authorized for customer 1150 at 07:29
+50078,1171,2026-01-03 14:57:00,1396.79,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1171 at 14:57
+50079,1114,2026-03-30 18:19:00,3099.76,GBP,Netflix,Dining,Transaction authorized for customer 1114 at 18:19
+50080,1065,2026-04-27 09:12:00,4846.96,GBP,Shell,Groceries,Transaction authorized for customer 1065 at 09:12
+50081,1061,2026-04-08 18:22:00,2788.9,GBP,Uber,Groceries,Transaction authorized for customer 1061 at 18:22
+50082,1169,2026-04-12 08:00:00,2745.84,GBP,Amazon UK,Utilities,Transaction authorized for customer 1169 at 08:00
+50083,1191,2026-05-08 09:49:00,3874.97,GBP,British Airways,Entertainment,Transaction authorized for customer 1191 at 09:49
+50084,1163,2026-02-18 19:16:00,3287.96,GBP,Sainsbury's,Dining,Transaction authorized for customer 1163 at 19:16
+50085,1025,2026-06-10 20:02:00,1500.05,GBP,Shell,Groceries,Transaction authorized for customer 1025 at 20:02
+50086,1149,2026-04-04 23:08:00,439.42,GBP,Uber,Travel,Transaction authorized for customer 1149 at 23:08
+50087,1192,2026-04-17 05:12:00,643.14,GBP,British Airways,Utilities,Transaction authorized for customer 1192 at 05:12
+50088,1129,2026-03-11 05:16:00,4433.35,GBP,Shell,Travel,Transaction authorized for customer 1129 at 05:16
+50089,1192,2026-03-28 03:29:00,4670.13,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1192 at 03:29
+50090,1174,2026-07-05 21:25:00,4691.34,GBP,British Airways,Groceries,Transaction authorized for customer 1174 at 21:25
+50091,1102,2026-01-04 08:34:00,601.6,GBP,British Airways,Dining,Transaction authorized for customer 1102 at 08:34
+50092,1192,2026-06-22 08:37:00,1849.52,GBP,British Airways,Groceries,Transaction authorized for customer 1192 at 08:37
+50093,1173,2026-03-01 15:01:00,3005.75,GBP,British Airways,Utilities,Transaction authorized for customer 1173 at 15:01
+50094,1057,2026-06-15 02:40:00,3996.14,GBP,Uber,Dining,Transaction authorized for customer 1057 at 02:40
+50095,1105,2026-01-30 04:02:00,4589.5,GBP,Uber,Electronics,Transaction authorized for customer 1105 at 04:02
+50096,1030,2026-01-25 07:56:00,2608.26,GBP,Netflix,Electronics,Transaction authorized for customer 1030 at 07:56
+50097,1095,2026-06-21 23:44:00,4588.11,GBP,Netflix,Utilities,Transaction authorized for customer 1095 at 23:44
+50098,1191,2026-07-06 04:56:00,2013.65,GBP,Tesco,Electronics,Transaction authorized for customer 1191 at 04:56
+50099,1158,2026-04-15 08:02:00,3348.64,GBP,Apple Store,Electronics,Transaction authorized for customer 1158 at 08:02
+50100,1114,2026-03-02 11:06:00,4757.55,GBP,British Airways,Utilities,Transaction authorized for customer 1114 at 11:06
+50101,1166,2026-04-02 01:25:00,1339.84,GBP,Tesco,Electronics,Transaction authorized for customer 1166 at 01:25
+50102,1024,2026-06-19 06:41:00,3102.44,GBP,Amazon UK,Groceries,Transaction authorized for customer 1024 at 06:41
+50103,1086,2026-03-04 04:50:00,2739.29,GBP,Tesco,Utilities,Transaction authorized for customer 1086 at 04:50
+50104,1054,2026-05-31 06:52:00,4218.35,GBP,British Airways,Entertainment,Transaction authorized for customer 1054 at 06:52
+50105,1153,2026-01-01 08:54:00,4772.58,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1153 at 08:54
+50106,1065,2026-07-24 05:07:00,3206.98,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1065 at 05:07
+50107,1004,2026-04-02 07:37:00,1571.98,GBP,Sainsbury's,Travel,Transaction authorized for customer 1004 at 07:37
+50108,1014,2026-02-02 23:26:00,2552.7,GBP,Tesco,Electronics,Transaction authorized for customer 1014 at 23:26
+50109,1115,2026-07-19 11:32:00,2880.3,GBP,Shell,Utilities,Transaction authorized for customer 1115 at 11:32
+50110,1057,2026-06-07 01:46:00,3799.19,GBP,Uber,Electronics,Transaction authorized for customer 1057 at 01:46
+50111,1165,2026-01-08 01:30:00,4109.78,GBP,Netflix,Dining,Transaction authorized for customer 1165 at 01:30
+50112,1028,2026-05-06 22:58:00,2152.67,GBP,Tesco,Travel,Transaction authorized for customer 1028 at 22:58
+50113,1156,2026-02-07 02:08:00,1335.64,GBP,British Airways,Electronics,Transaction authorized for customer 1156 at 02:08
+50114,1153,2026-05-16 09:29:00,2453.16,GBP,Netflix,Groceries,Transaction authorized for customer 1153 at 09:29
+50115,1180,2026-01-30 20:41:00,4257.18,GBP,Apple Store,Electronics,Transaction authorized for customer 1180 at 20:41
+50116,1116,2026-02-28 13:21:00,4013.41,GBP,Netflix,Electronics,Transaction authorized for customer 1116 at 13:21
+50117,1187,2026-01-25 10:27:00,1517.46,GBP,Uber,Travel,Transaction authorized for customer 1187 at 10:27
+50118,1040,2026-06-25 15:04:00,444.71,GBP,Tesco,Groceries,Transaction authorized for customer 1040 at 15:04
+50119,1111,2026-01-25 23:47:00,1808.91,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1111 at 23:47
+50120,1016,2026-05-31 17:35:00,1600.46,GBP,Tesco,Electronics,Transaction authorized for customer 1016 at 17:35
+50121,1091,2026-06-20 13:55:00,4442.05,GBP,Amazon UK,Travel,Transaction authorized for customer 1091 at 13:55
+50122,1154,2026-03-21 11:06:00,2803.96,GBP,Apple Store,Entertainment,Transaction authorized for customer 1154 at 11:06
+50123,1169,2026-05-04 07:54:00,527.09,GBP,British Airways,Groceries,Transaction authorized for customer 1169 at 07:54
+50124,1196,2026-03-13 18:14:00,3915.51,GBP,Amazon UK,Utilities,Transaction authorized for customer 1196 at 18:14
+50125,1169,2026-08-01 22:17:00,142.85,GBP,Uber,Dining,Transaction authorized for customer 1169 at 22:17
+50126,1196,2026-03-21 10:22:00,32.1,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1196 at 10:22
+50127,1169,2026-04-13 02:09:00,3594.35,GBP,Amazon UK,Groceries,Transaction authorized for customer 1169 at 02:09
+50128,1192,2026-05-16 06:24:00,2037.64,GBP,British Airways,Entertainment,Transaction authorized for customer 1192 at 06:24
+50129,1095,2026-03-21 23:20:00,3768.21,GBP,Tesco,Groceries,Transaction authorized for customer 1095 at 23:20
+50130,1040,2026-02-10 19:03:00,3269.56,GBP,Uber,Electronics,Transaction authorized for customer 1040 at 19:03
+50131,1170,2026-04-19 15:38:00,2145.31,GBP,Uber,Entertainment,Transaction authorized for customer 1170 at 15:38
+50132,1194,2026-05-12 03:22:00,2086.51,GBP,Uber,Dining,Transaction authorized for customer 1194 at 03:22
+50133,1174,2026-06-01 15:33:00,3236.43,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1174 at 15:33
+50134,1102,2026-06-03 01:00:00,993.44,GBP,Apple Store,Entertainment,Transaction authorized for customer 1102 at 01:00
+50135,1196,2026-03-07 09:20:00,584.12,GBP,Shell,Dining,Transaction authorized for customer 1196 at 09:20
+50136,1111,2026-02-14 04:24:00,2584.19,GBP,Apple Store,Utilities,Transaction authorized for customer 1111 at 04:24
+50137,1144,2026-08-02 21:51:00,1719.33,GBP,Netflix,Dining,Transaction authorized for customer 1144 at 21:51
+50138,1011,2026-04-22 00:29:00,4467.83,GBP,British Airways,Utilities,Transaction authorized for customer 1011 at 00:29
+50139,1110,2026-05-27 12:45:00,3105.59,GBP,Uber,Groceries,Transaction authorized for customer 1110 at 12:45
+50140,1104,2026-01-06 10:10:00,3886.91,GBP,Shell,Dining,Transaction authorized for customer 1104 at 10:10
+50141,1093,2026-01-23 13:54:00,515.67,GBP,Netflix,Utilities,Transaction authorized for customer 1093 at 13:54
+50142,1103,2026-05-15 02:25:00,4222.37,GBP,British Airways,Entertainment,Transaction authorized for customer 1103 at 02:25
+50143,1086,2026-07-19 05:04:00,2477.07,GBP,Tesco,Utilities,Transaction authorized for customer 1086 at 05:04
+50144,1131,2026-02-19 11:22:00,3528.47,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1131 at 11:22
+50145,1027,2026-02-07 08:12:00,843.54,GBP,Sainsbury's,Dining,Transaction authorized for customer 1027 at 08:12
+50146,1020,2026-02-15 20:31:00,2251.51,GBP,Shell,Dining,Transaction authorized for customer 1020 at 20:31
+50147,1145,2026-06-14 20:39:00,1569.25,GBP,British Airways,Entertainment,Transaction authorized for customer 1145 at 20:39
+50148,1113,2026-01-18 15:28:00,3063.14,GBP,Uber,Utilities,Transaction authorized for customer 1113 at 15:28
+50149,1015,2026-04-01 16:04:00,1507.2,GBP,Shell,Groceries,Transaction authorized for customer 1015 at 16:04
+50150,1015,2026-04-05 09:04:00,3127.52,GBP,Tesco,Utilities,Transaction authorized for customer 1015 at 09:04
+50151,1153,2026-05-10 12:29:00,2815.65,GBP,Amazon UK,Electronics,Transaction authorized for customer 1153 at 12:29
+50152,1147,2026-06-16 06:20:00,2935.27,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1147 at 06:20
+50153,1116,2026-01-27 10:45:00,411.29,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1116 at 10:45
+50154,1064,2026-07-01 14:28:00,2542.92,GBP,Sainsbury's,Travel,Transaction authorized for customer 1064 at 14:28
+50155,1096,2026-03-14 12:26:00,3756.72,GBP,Amazon UK,Dining,Transaction authorized for customer 1096 at 12:26
+50156,1166,2026-03-27 02:21:00,460.62,GBP,Netflix,Travel,Transaction authorized for customer 1166 at 02:21
+50157,1065,2026-07-05 21:58:00,2924.09,GBP,Sainsbury's,Travel,Transaction authorized for customer 1065 at 21:58
+50158,1021,2026-05-30 21:09:00,4446.43,GBP,Uber,Dining,Transaction authorized for customer 1021 at 21:09
+50159,1179,2026-06-19 12:08:00,2886.96,GBP,Tesco,Travel,Transaction authorized for customer 1179 at 12:08
+50160,1144,2026-04-07 20:50:00,1594.79,GBP,Sainsbury's,Dining,Transaction authorized for customer 1144 at 20:50
+50161,1180,2026-08-01 23:43:00,4425.59,GBP,Tesco,Dining,Transaction authorized for customer 1180 at 23:43
+50162,1172,2026-04-19 16:23:00,90.87,GBP,Uber,Entertainment,Transaction authorized for customer 1172 at 16:23
+50163,1055,2026-03-29 15:12:00,1100.67,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1055 at 15:12
+50164,1020,2026-03-17 03:32:00,3739.32,GBP,Amazon UK,Dining,Transaction authorized for customer 1020 at 03:32
+50165,1087,2026-07-16 19:08:00,2897.65,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1087 at 19:08
+50166,1047,2026-08-01 22:49:00,3030.93,GBP,Sainsbury's,Dining,Transaction authorized for customer 1047 at 22:49
+50167,1113,2026-01-12 13:23:00,3281.17,GBP,Apple Store,Electronics,Transaction authorized for customer 1113 at 13:23
+50168,1157,2026-03-14 23:50:00,2178.68,GBP,Apple Store,Travel,Transaction authorized for customer 1157 at 23:50
+50169,1121,2026-08-02 06:23:00,3290.59,GBP,Shell,Electronics,Transaction authorized for customer 1121 at 06:23
+50170,1197,2026-03-14 12:32:00,2559.36,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1197 at 12:32
+50171,1155,2026-02-05 08:03:00,3110.62,GBP,British Airways,Utilities,Transaction authorized for customer 1155 at 08:03
+50172,1027,2026-07-02 16:54:00,606.88,GBP,Tesco,Entertainment,Transaction authorized for customer 1027 at 16:54
+50173,1070,2026-04-26 16:09:00,4031.0,GBP,Tesco,Entertainment,Transaction authorized for customer 1070 at 16:09
+50174,1116,2026-03-31 00:26:00,260.66,GBP,British Airways,Entertainment,Transaction authorized for customer 1116 at 00:26
+50175,1099,2026-01-21 11:14:00,139.14,GBP,Tesco,Dining,Transaction authorized for customer 1099 at 11:14
+50176,1167,2026-03-27 04:08:00,188.17,GBP,Shell,Dining,Transaction authorized for customer 1167 at 04:08
+50177,1036,2026-07-14 22:30:00,2177.1,GBP,Amazon UK,Groceries,Transaction authorized for customer 1036 at 22:30
+50178,1005,2026-03-07 06:53:00,727.3,GBP,Netflix,Groceries,Transaction authorized for customer 1005 at 06:53
+50179,1199,2026-03-15 07:19:00,593.16,GBP,Apple Store,Electronics,Transaction authorized for customer 1199 at 07:19
+50180,1164,2026-07-23 19:29:00,306.96,GBP,Shell,Utilities,Transaction authorized for customer 1164 at 19:29
+50181,1138,2026-01-05 20:32:00,2790.04,GBP,Sainsbury's,Travel,Transaction authorized for customer 1138 at 20:32
+50182,1110,2026-01-01 19:22:00,1168.64,GBP,Netflix,Entertainment,Transaction authorized for customer 1110 at 19:22
+50183,1171,2026-06-21 02:33:00,4727.14,GBP,Tesco,Utilities,Transaction authorized for customer 1171 at 02:33
+50184,1140,2026-05-10 16:35:00,101.07,GBP,Shell,Groceries,Transaction authorized for customer 1140 at 16:35
+50185,1163,2026-04-10 11:16:00,3625.12,GBP,British Airways,Groceries,Transaction authorized for customer 1163 at 11:16
+50186,1089,2026-03-03 23:42:00,3047.98,GBP,British Airways,Entertainment,Transaction authorized for customer 1089 at 23:42
+50187,1012,2026-04-01 17:21:00,3945.98,GBP,Sainsbury's,Dining,Transaction authorized for customer 1012 at 17:21
+50188,1119,2026-06-28 15:40:00,886.09,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1119 at 15:40
+50189,1184,2026-07-18 14:02:00,1424.96,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1184 at 14:02
+50190,1011,2026-03-22 09:32:00,1932.89,GBP,Shell,Travel,Transaction authorized for customer 1011 at 09:32
+50191,1010,2026-07-12 20:12:00,1389.42,GBP,Amazon UK,Dining,Transaction authorized for customer 1010 at 20:12
+50192,1085,2026-03-11 03:51:00,1786.47,GBP,Netflix,Dining,Transaction authorized for customer 1085 at 03:51
+50193,1113,2026-04-09 10:11:00,2407.85,GBP,Shell,Travel,Transaction authorized for customer 1113 at 10:11
+50194,1133,2026-03-10 02:46:00,2060.26,GBP,Netflix,Utilities,Transaction authorized for customer 1133 at 02:46
+50195,1047,2026-05-20 09:20:00,499.84,GBP,British Airways,Dining,Transaction authorized for customer 1047 at 09:20
+50196,1076,2026-03-20 14:38:00,3481.37,GBP,Sainsbury's,Dining,Transaction authorized for customer 1076 at 14:38
+50197,1114,2026-03-31 14:02:00,3525.73,GBP,British Airways,Utilities,Transaction authorized for customer 1114 at 14:02
+50198,1112,2026-03-12 20:50:00,4597.47,GBP,Tesco,Dining,Transaction authorized for customer 1112 at 20:50
+50199,1164,2026-04-14 11:32:00,3885.81,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1164 at 11:32
+50200,1037,2026-08-06 19:43:00,3789.91,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1037 at 19:43
+50201,1018,2026-03-02 20:23:00,1758.02,GBP,Amazon UK,Utilities,Transaction authorized for customer 1018 at 20:23
+50202,1040,2026-06-23 14:23:00,1805.83,GBP,Tesco,Utilities,Transaction authorized for customer 1040 at 14:23
+50203,1036,2026-05-16 11:25:00,1526.48,GBP,Uber,Entertainment,Transaction authorized for customer 1036 at 11:25
+50204,1030,2026-01-07 23:11:00,2421.62,GBP,Netflix,Utilities,Transaction authorized for customer 1030 at 23:11
+50205,1031,2026-03-09 08:45:00,2165.81,GBP,Uber,Dining,Transaction authorized for customer 1031 at 08:45
+50206,1126,2026-02-21 03:08:00,4136.58,GBP,Shell,Entertainment,Transaction authorized for customer 1126 at 03:08
+50207,1183,2026-04-24 02:51:00,3308.15,GBP,British Airways,Dining,Transaction authorized for customer 1183 at 02:51
+50208,1089,2026-07-01 02:35:00,2630.68,GBP,Uber,Entertainment,Transaction authorized for customer 1089 at 02:35
+50209,1183,2026-07-01 22:40:00,846.41,GBP,British Airways,Utilities,Transaction authorized for customer 1183 at 22:40
+50210,1058,2026-02-01 06:50:00,675.71,GBP,Shell,Groceries,Transaction authorized for customer 1058 at 06:50
+50211,1093,2026-05-22 18:23:00,2268.25,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1093 at 18:23
+50212,1023,2026-01-17 09:25:00,4848.04,GBP,Shell,Utilities,Transaction authorized for customer 1023 at 09:25
+50213,1106,2026-07-16 13:52:00,2789.33,GBP,Sainsbury's,Travel,Transaction authorized for customer 1106 at 13:52
+50214,1165,2026-01-19 14:29:00,3299.33,GBP,British Airways,Entertainment,Transaction authorized for customer 1165 at 14:29
+50215,1200,2026-05-22 20:37:00,884.57,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1200 at 20:37
+50216,1129,2026-01-15 03:33:00,744.24,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1129 at 03:33
+50217,1083,2026-07-01 07:22:00,4595.42,GBP,Uber,Groceries,Transaction authorized for customer 1083 at 07:22
+50218,1065,2026-02-20 20:35:00,1332.9,GBP,Uber,Utilities,Transaction authorized for customer 1065 at 20:35
+50219,1137,2026-01-24 16:41:00,819.96,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1137 at 16:41
+50220,1169,2026-06-09 23:57:00,2935.91,GBP,Amazon UK,Groceries,Transaction authorized for customer 1169 at 23:57
+50221,1021,2026-01-12 20:49:00,2798.4,GBP,Apple Store,Utilities,Transaction authorized for customer 1021 at 20:49
+50222,1107,2026-06-08 20:01:00,2416.74,GBP,Uber,Dining,Transaction authorized for customer 1107 at 20:01
+50223,1078,2026-05-04 07:51:00,3916.13,GBP,Netflix,Travel,Transaction authorized for customer 1078 at 07:51
+50224,1117,2026-01-19 22:03:00,768.79,GBP,Netflix,Electronics,Transaction authorized for customer 1117 at 22:03
+50225,1119,2026-02-22 10:38:00,698.93,GBP,British Airways,Dining,Transaction authorized for customer 1119 at 10:38
+50226,1089,2026-04-13 04:48:00,1798.69,GBP,Tesco,Travel,Transaction authorized for customer 1089 at 04:48
+50227,1062,2026-04-30 03:17:00,2181.92,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1062 at 03:17
+50228,1013,2026-03-16 12:55:00,2985.54,GBP,Apple Store,Entertainment,Transaction authorized for customer 1013 at 12:55
+50229,1084,2026-05-28 23:20:00,922.72,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1084 at 23:20
+50230,1132,2026-04-30 15:56:00,1498.15,GBP,Amazon UK,Groceries,Transaction authorized for customer 1132 at 15:56
+50231,1101,2026-05-10 14:15:00,1045.41,GBP,British Airways,Groceries,Transaction authorized for customer 1101 at 14:15
+50232,1013,2026-03-14 15:38:00,4279.64,GBP,Shell,Travel,Transaction authorized for customer 1013 at 15:38
+50233,1138,2026-01-03 03:27:00,651.75,GBP,Uber,Dining,Transaction authorized for customer 1138 at 03:27
+50234,1094,2026-07-15 12:23:00,221.81,GBP,Amazon UK,Utilities,Transaction authorized for customer 1094 at 12:23
+50235,1144,2026-02-19 11:35:00,1401.5,GBP,Netflix,Utilities,Transaction authorized for customer 1144 at 11:35
+50236,1116,2026-07-15 17:17:00,4003.2,GBP,Tesco,Entertainment,Transaction authorized for customer 1116 at 17:17
+50237,1025,2026-04-11 11:50:00,4785.95,GBP,British Airways,Entertainment,Transaction authorized for customer 1025 at 11:50
+50238,1051,2026-06-04 16:25:00,2426.63,GBP,Amazon UK,Groceries,Transaction authorized for customer 1051 at 16:25
+50239,1036,2026-07-02 10:51:00,2298.97,GBP,Shell,Entertainment,Transaction authorized for customer 1036 at 10:51
+50240,1156,2026-05-12 04:20:00,4517.31,GBP,British Airways,Entertainment,Transaction authorized for customer 1156 at 04:20
+50241,1101,2026-06-07 23:53:00,1453.04,GBP,British Airways,Utilities,Transaction authorized for customer 1101 at 23:53
+50242,1131,2026-05-17 15:45:00,2731.28,GBP,Shell,Groceries,Transaction authorized for customer 1131 at 15:45
+50243,1095,2026-03-26 21:07:00,4752.56,GBP,Uber,Dining,Transaction authorized for customer 1095 at 21:07
+50244,1177,2026-06-11 00:38:00,2303.08,GBP,Apple Store,Dining,Transaction authorized for customer 1177 at 00:38
+50245,1014,2026-05-30 15:10:00,2543.72,GBP,Netflix,Entertainment,Transaction authorized for customer 1014 at 15:10
+50246,1175,2026-03-04 01:36:00,4598.92,GBP,Tesco,Entertainment,Transaction authorized for customer 1175 at 01:36
+50247,1005,2026-04-23 10:26:00,736.56,GBP,Apple Store,Electronics,Transaction authorized for customer 1005 at 10:26
+50248,1129,2026-07-18 19:58:00,2288.61,GBP,Amazon UK,Dining,Transaction authorized for customer 1129 at 19:58
+50249,1036,2026-05-13 06:35:00,1578.18,GBP,Shell,Utilities,Transaction authorized for customer 1036 at 06:35
+50250,1097,2026-03-22 05:29:00,4424.02,GBP,British Airways,Utilities,Transaction authorized for customer 1097 at 05:29
+50251,1091,2026-06-23 23:43:00,3120.94,GBP,Uber,Utilities,Transaction authorized for customer 1091 at 23:43
+50252,1124,2026-02-19 07:17:00,2707.83,GBP,Apple Store,Travel,Transaction authorized for customer 1124 at 07:17
+50253,1198,2026-03-15 22:13:00,3348.44,GBP,Shell,Travel,Transaction authorized for customer 1198 at 22:13
+50254,1123,2026-03-31 17:59:00,4532.42,GBP,Uber,Travel,Transaction authorized for customer 1123 at 17:59
+50255,1032,2026-05-27 21:34:00,1843.07,GBP,Netflix,Travel,Transaction authorized for customer 1032 at 21:34
+50256,1198,2026-07-25 04:18:00,206.42,GBP,Tesco,Travel,Transaction authorized for customer 1198 at 04:18
+50257,1114,2026-06-17 08:47:00,2324.84,GBP,Apple Store,Utilities,Transaction authorized for customer 1114 at 08:47
+50258,1070,2026-05-24 22:17:00,667.93,GBP,Apple Store,Entertainment,Transaction authorized for customer 1070 at 22:17
+50259,1013,2026-06-21 16:14:00,3094.94,GBP,Amazon UK,Groceries,Transaction authorized for customer 1013 at 16:14
+50260,1106,2026-03-26 22:30:00,489.89,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1106 at 22:30
+50261,1141,2026-02-10 13:41:00,4535.07,GBP,Shell,Electronics,Transaction authorized for customer 1141 at 13:41
+50262,1167,2026-02-21 09:20:00,1386.05,GBP,Amazon UK,Groceries,Transaction authorized for customer 1167 at 09:20
+50263,1167,2026-05-27 07:34:00,3583.28,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1167 at 07:34
+50264,1107,2026-08-03 05:59:00,4460.43,GBP,Netflix,Electronics,Transaction authorized for customer 1107 at 05:59
+50265,1048,2026-07-11 09:56:00,184.12,GBP,Uber,Utilities,Transaction authorized for customer 1048 at 09:56
+50266,1155,2026-01-28 10:18:00,2204.96,GBP,Shell,Entertainment,Transaction authorized for customer 1155 at 10:18
+50267,1130,2026-04-30 08:12:00,3923.23,GBP,British Airways,Entertainment,Transaction authorized for customer 1130 at 08:12
+50268,1188,2026-04-28 20:16:00,3485.9,GBP,Amazon UK,Dining,Transaction authorized for customer 1188 at 20:16
+50269,1087,2026-07-22 09:36:00,3271.66,GBP,Apple Store,Entertainment,Transaction authorized for customer 1087 at 09:36
+50270,1157,2026-08-08 20:57:00,1968.11,GBP,Netflix,Utilities,Transaction authorized for customer 1157 at 20:57
+50271,1084,2026-01-23 12:42:00,464.88,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1084 at 12:42
+50272,1083,2026-03-05 00:16:00,1861.88,GBP,Shell,Travel,Transaction authorized for customer 1083 at 00:16
+50273,1085,2026-03-19 18:46:00,2779.52,GBP,Uber,Dining,Transaction authorized for customer 1085 at 18:46
+50274,1093,2026-06-27 07:03:00,3239.59,GBP,Shell,Travel,Transaction authorized for customer 1093 at 07:03
+50275,1041,2026-04-14 21:32:00,4477.26,GBP,Uber,Dining,Transaction authorized for customer 1041 at 21:32
+50276,1031,2026-06-13 09:23:00,2981.9,GBP,Apple Store,Entertainment,Transaction authorized for customer 1031 at 09:23
+50277,1123,2026-02-09 14:47:00,4795.89,GBP,British Airways,Electronics,Transaction authorized for customer 1123 at 14:47
+50278,1180,2026-05-21 15:48:00,2608.12,GBP,Apple Store,Entertainment,Transaction authorized for customer 1180 at 15:48
+50279,1175,2026-07-13 19:55:00,3819.28,GBP,Shell,Utilities,Transaction authorized for customer 1175 at 19:55
+50280,1181,2026-04-03 02:58:00,2737.31,GBP,Amazon UK,Utilities,Transaction authorized for customer 1181 at 02:58
+50281,1130,2026-02-21 18:34:00,728.91,GBP,British Airways,Utilities,Transaction authorized for customer 1130 at 18:34
+50282,1114,2026-01-30 21:13:00,3477.76,GBP,Shell,Groceries,Transaction authorized for customer 1114 at 21:13
+50283,1131,2026-04-25 01:29:00,642.1,GBP,Netflix,Electronics,Transaction authorized for customer 1131 at 01:29
+50284,1145,2026-01-15 17:29:00,3263.74,GBP,Uber,Dining,Transaction authorized for customer 1145 at 17:29
+50285,1006,2026-04-12 08:52:00,17.12,GBP,Apple Store,Utilities,Transaction authorized for customer 1006 at 08:52
+50286,1019,2026-01-12 13:22:00,3397.62,GBP,Amazon UK,Groceries,Transaction authorized for customer 1019 at 13:22
+50287,1121,2026-01-09 09:26:00,874.96,GBP,Sainsbury's,Dining,Transaction authorized for customer 1121 at 09:26
+50288,1187,2026-06-15 13:23:00,4815.37,GBP,Netflix,Electronics,Transaction authorized for customer 1187 at 13:23
+50289,1097,2026-04-07 02:43:00,4676.19,GBP,Sainsbury's,Dining,Transaction authorized for customer 1097 at 02:43
+50290,1090,2026-01-31 05:34:00,1907.85,GBP,Sainsbury's,Dining,Transaction authorized for customer 1090 at 05:34
+50291,1058,2026-08-02 00:48:00,112.71,GBP,Uber,Electronics,Transaction authorized for customer 1058 at 00:48
+50292,1173,2026-07-04 17:27:00,2581.05,GBP,Apple Store,Entertainment,Transaction authorized for customer 1173 at 17:27
+50293,1118,2026-03-30 04:17:00,916.16,GBP,Tesco,Groceries,Transaction authorized for customer 1118 at 04:17
+50294,1170,2026-04-18 19:49:00,4540.91,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1170 at 19:49
+50295,1053,2026-01-18 03:38:00,165.26,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1053 at 03:38
+50296,1190,2026-01-12 12:28:00,1138.46,GBP,Apple Store,Groceries,Transaction authorized for customer 1190 at 12:28
+50297,1036,2026-05-09 09:14:00,3957.02,GBP,British Airways,Utilities,Transaction authorized for customer 1036 at 09:14
+50298,1154,2026-07-17 21:52:00,1556.92,GBP,Uber,Entertainment,Transaction authorized for customer 1154 at 21:52
+50299,1170,2026-05-14 07:26:00,1459.18,GBP,Amazon UK,Utilities,Transaction authorized for customer 1170 at 07:26
+50300,1152,2026-07-08 05:40:00,3292.74,GBP,Shell,Groceries,Transaction authorized for customer 1152 at 05:40
+50301,1089,2026-06-14 21:24:00,3811.69,GBP,British Airways,Dining,Transaction authorized for customer 1089 at 21:24
+50302,1107,2026-04-15 04:19:00,1827.39,GBP,Shell,Entertainment,Transaction authorized for customer 1107 at 04:19
+50303,1058,2026-03-18 22:09:00,3908.5,GBP,Amazon UK,Utilities,Transaction authorized for customer 1058 at 22:09
+50304,1106,2026-04-17 17:33:00,652.51,GBP,Apple Store,Travel,Transaction authorized for customer 1106 at 17:33
+50305,1053,2026-03-26 20:05:00,4472.99,GBP,British Airways,Groceries,Transaction authorized for customer 1053 at 20:05
+50306,1138,2026-07-05 06:03:00,1303.87,GBP,Amazon UK,Groceries,Transaction authorized for customer 1138 at 06:03
+50307,1049,2026-07-25 18:46:00,3257.36,GBP,Apple Store,Electronics,Transaction authorized for customer 1049 at 18:46
+50308,1054,2026-03-27 09:58:00,76.83,GBP,Apple Store,Dining,Transaction authorized for customer 1054 at 09:58
+50309,1031,2026-07-11 15:58:00,1178.47,GBP,Apple Store,Electronics,Transaction authorized for customer 1031 at 15:58
+50310,1062,2026-05-22 10:49:00,1374.63,GBP,Shell,Utilities,Transaction authorized for customer 1062 at 10:49
+50311,1167,2026-04-02 09:16:00,1745.88,GBP,Shell,Electronics,Transaction authorized for customer 1167 at 09:16
+50312,1026,2026-07-25 23:30:00,3694.5,GBP,British Airways,Entertainment,Transaction authorized for customer 1026 at 23:30
+50313,1095,2026-03-22 13:02:00,2729.34,GBP,Apple Store,Dining,Transaction authorized for customer 1095 at 13:02
+50314,1038,2026-01-05 08:35:00,4533.74,GBP,Netflix,Travel,Transaction authorized for customer 1038 at 08:35
+50315,1040,2026-02-20 10:14:00,1843.77,GBP,Apple Store,Electronics,Transaction authorized for customer 1040 at 10:14
+50316,1141,2026-06-17 21:21:00,1249.89,GBP,Shell,Dining,Transaction authorized for customer 1141 at 21:21
+50317,1165,2026-07-09 15:29:00,818.01,GBP,British Airways,Entertainment,Transaction authorized for customer 1165 at 15:29
+50318,1036,2026-07-04 17:31:00,894.67,GBP,Amazon UK,Utilities,Transaction authorized for customer 1036 at 17:31
+50319,1009,2026-08-03 02:52:00,3241.67,GBP,Amazon UK,Electronics,Transaction authorized for customer 1009 at 02:52
+50320,1036,2026-08-04 20:14:00,331.97,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1036 at 20:14
+50321,1056,2026-05-10 14:23:00,295.53,GBP,Shell,Dining,Transaction authorized for customer 1056 at 14:23
+50322,1125,2026-01-05 00:34:00,2676.59,GBP,Amazon UK,Groceries,Transaction authorized for customer 1125 at 00:34
+50323,1136,2026-07-04 08:34:00,4740.83,GBP,Amazon UK,Utilities,Transaction authorized for customer 1136 at 08:34
+50324,1179,2026-06-22 13:51:00,4557.75,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1179 at 13:51
+50325,1025,2026-05-15 04:15:00,932.89,GBP,Uber,Travel,Transaction authorized for customer 1025 at 04:15
+50326,1069,2026-07-23 12:05:00,1810.87,GBP,Netflix,Electronics,Transaction authorized for customer 1069 at 12:05
+50327,1145,2026-03-04 22:14:00,1456.63,GBP,Tesco,Dining,Transaction authorized for customer 1145 at 22:14
+50328,1167,2026-07-14 01:05:00,1967.09,GBP,Netflix,Utilities,Transaction authorized for customer 1167 at 01:05
+50329,1122,2026-01-15 20:00:00,3409.54,GBP,Tesco,Electronics,Transaction authorized for customer 1122 at 20:00
+50330,1112,2026-06-15 10:36:00,4740.1,GBP,Tesco,Utilities,Transaction authorized for customer 1112 at 10:36
+50331,1011,2026-02-28 06:57:00,4210.7,GBP,Shell,Travel,Transaction authorized for customer 1011 at 06:57
+50332,1012,2026-01-20 21:59:00,1361.61,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1012 at 21:59
+50333,1081,2026-01-05 06:37:00,701.47,GBP,Netflix,Groceries,Transaction authorized for customer 1081 at 06:37
+50334,1077,2026-02-11 18:15:00,2749.56,GBP,Netflix,Dining,Transaction authorized for customer 1077 at 18:15
+50335,1139,2026-03-26 12:48:00,3588.41,GBP,Tesco,Utilities,Transaction authorized for customer 1139 at 12:48
+50336,1191,2026-03-30 01:06:00,2121.29,GBP,Tesco,Travel,Transaction authorized for customer 1191 at 01:06
+50337,1155,2026-07-16 19:38:00,1925.52,GBP,British Airways,Groceries,Transaction authorized for customer 1155 at 19:38
+50338,1163,2026-03-11 14:31:00,1108.4,GBP,Netflix,Electronics,Transaction authorized for customer 1163 at 14:31
+50339,1048,2026-06-24 18:42:00,1844.9,GBP,Uber,Entertainment,Transaction authorized for customer 1048 at 18:42
+50340,1183,2026-01-19 02:17:00,750.09,GBP,Sainsbury's,Dining,Transaction authorized for customer 1183 at 02:17
+50341,1100,2026-03-23 11:06:00,446.15,GBP,Uber,Electronics,Transaction authorized for customer 1100 at 11:06
+50342,1093,2026-07-14 08:06:00,644.83,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1093 at 08:06
+50343,1115,2026-05-23 17:32:00,1980.49,GBP,Amazon UK,Groceries,Transaction authorized for customer 1115 at 17:32
+50344,1091,2026-05-22 02:38:00,2901.52,GBP,British Airways,Electronics,Transaction authorized for customer 1091 at 02:38
+50345,1004,2026-03-16 13:24:00,3779.52,GBP,Apple Store,Utilities,Transaction authorized for customer 1004 at 13:24
+50346,1134,2026-02-13 21:24:00,824.16,GBP,Uber,Travel,Transaction authorized for customer 1134 at 21:24
+50347,1069,2026-05-07 04:04:00,813.04,GBP,Uber,Electronics,Transaction authorized for customer 1069 at 04:04
+50348,1077,2026-05-04 02:23:00,1222.61,GBP,Apple Store,Dining,Transaction authorized for customer 1077 at 02:23
+50349,1161,2026-05-07 19:39:00,950.42,GBP,Tesco,Entertainment,Transaction authorized for customer 1161 at 19:39
+50350,1078,2026-01-02 12:21:00,4082.22,GBP,Netflix,Travel,Transaction authorized for customer 1078 at 12:21
+50351,1113,2026-03-27 13:52:00,3994.59,GBP,Sainsbury's,Travel,Transaction authorized for customer 1113 at 13:52
+50352,1083,2026-06-04 22:12:00,2324.5,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1083 at 22:12
+50353,1082,2026-03-16 23:44:00,3070.49,GBP,Apple Store,Travel,Transaction authorized for customer 1082 at 23:44
+50354,1097,2026-03-13 12:23:00,554.57,GBP,Apple Store,Utilities,Transaction authorized for customer 1097 at 12:23
+50355,1140,2026-02-16 21:49:00,2669.11,GBP,Shell,Dining,Transaction authorized for customer 1140 at 21:49
+50356,1054,2026-04-23 09:53:00,3361.02,GBP,Netflix,Dining,Transaction authorized for customer 1054 at 09:53
+50357,1128,2026-02-05 20:19:00,1175.7,GBP,Sainsbury's,Dining,Transaction authorized for customer 1128 at 20:19
+50358,1109,2026-07-22 12:04:00,2179.35,GBP,Shell,Utilities,Transaction authorized for customer 1109 at 12:04
+50359,1103,2026-05-17 16:59:00,4464.1,GBP,Netflix,Utilities,Transaction authorized for customer 1103 at 16:59
+50360,1010,2026-07-22 11:44:00,4343.44,GBP,Tesco,Groceries,Transaction authorized for customer 1010 at 11:44
+50361,1197,2026-03-05 21:42:00,1723.41,GBP,Amazon UK,Utilities,Transaction authorized for customer 1197 at 21:42
+50362,1166,2026-06-23 20:25:00,4689.12,GBP,British Airways,Electronics,Transaction authorized for customer 1166 at 20:25
+50363,1028,2026-01-03 03:16:00,1078.65,GBP,Apple Store,Electronics,Transaction authorized for customer 1028 at 03:16
+50364,1096,2026-04-11 14:49:00,3296.65,GBP,Sainsbury's,Travel,Transaction authorized for customer 1096 at 14:49
+50365,1007,2026-05-04 03:18:00,2018.94,GBP,Tesco,Groceries,Transaction authorized for customer 1007 at 03:18
+50366,1187,2026-02-06 11:19:00,1665.52,GBP,Apple Store,Utilities,Transaction authorized for customer 1187 at 11:19
+50367,1124,2026-03-31 15:06:00,2126.51,GBP,Shell,Travel,Transaction authorized for customer 1124 at 15:06
+50368,1018,2026-03-18 01:51:00,3448.0,GBP,Amazon UK,Travel,Transaction authorized for customer 1018 at 01:51
+50369,1166,2026-01-28 21:51:00,799.21,GBP,Apple Store,Utilities,Transaction authorized for customer 1166 at 21:51
+50370,1045,2026-05-22 05:21:00,2716.37,GBP,Shell,Entertainment,Transaction authorized for customer 1045 at 05:21
+50371,1104,2026-06-11 05:11:00,3107.22,GBP,Netflix,Electronics,Transaction authorized for customer 1104 at 05:11
+50372,1008,2026-07-08 19:56:00,959.03,GBP,Netflix,Electronics,Transaction authorized for customer 1008 at 19:56
+50373,1002,2026-06-30 06:13:00,1351.78,GBP,Tesco,Utilities,Transaction authorized for customer 1002 at 06:13
+50374,1027,2026-07-24 17:11:00,1775.68,GBP,Apple Store,Electronics,Transaction authorized for customer 1027 at 17:11
+50375,1030,2026-03-09 21:55:00,2375.27,GBP,British Airways,Utilities,Transaction authorized for customer 1030 at 21:55
+50376,1100,2026-06-06 12:37:00,556.24,GBP,British Airways,Electronics,Transaction authorized for customer 1100 at 12:37
+50377,1159,2026-02-14 21:45:00,3883.47,GBP,Tesco,Dining,Transaction authorized for customer 1159 at 21:45
+50378,1035,2026-03-22 03:15:00,1482.83,GBP,Sainsbury's,Travel,Transaction authorized for customer 1035 at 03:15
+50379,1178,2026-02-06 16:24:00,2029.91,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1178 at 16:24
+50380,1099,2026-04-19 05:31:00,3083.09,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1099 at 05:31
+50381,1043,2026-05-06 09:08:00,909.46,GBP,Shell,Utilities,Transaction authorized for customer 1043 at 09:08
+50382,1014,2026-04-02 00:31:00,664.35,GBP,Netflix,Utilities,Transaction authorized for customer 1014 at 00:31
+50383,1130,2026-06-17 15:26:00,3321.57,GBP,Netflix,Dining,Transaction authorized for customer 1130 at 15:26
+50384,1114,2026-05-06 05:05:00,2743.27,GBP,Apple Store,Travel,Transaction authorized for customer 1114 at 05:05
+50385,1009,2026-03-12 07:34:00,1401.83,GBP,Shell,Utilities,Transaction authorized for customer 1009 at 07:34
+50386,1191,2026-07-17 15:35:00,2478.63,GBP,Tesco,Travel,Transaction authorized for customer 1191 at 15:35
+50387,1199,2026-05-20 11:34:00,3990.11,GBP,Amazon UK,Dining,Transaction authorized for customer 1199 at 11:34
+50388,1113,2026-05-20 06:27:00,498.96,GBP,Apple Store,Travel,Transaction authorized for customer 1113 at 06:27
+50389,1009,2026-04-26 08:22:00,4182.01,GBP,Tesco,Electronics,Transaction authorized for customer 1009 at 08:22
+50390,1031,2026-07-18 07:13:00,3932.38,GBP,British Airways,Dining,Transaction authorized for customer 1031 at 07:13
+50391,1157,2026-06-11 13:10:00,2989.29,GBP,Apple Store,Entertainment,Transaction authorized for customer 1157 at 13:10
+50392,1016,2026-05-26 11:34:00,1365.06,GBP,Sainsbury's,Travel,Transaction authorized for customer 1016 at 11:34
+50393,1181,2026-03-16 09:36:00,1298.45,GBP,Tesco,Entertainment,Transaction authorized for customer 1181 at 09:36
+50394,1193,2026-07-21 13:58:00,289.89,GBP,Uber,Dining,Transaction authorized for customer 1193 at 13:58
+50395,1033,2026-06-29 04:15:00,711.42,GBP,British Airways,Entertainment,Transaction authorized for customer 1033 at 04:15
+50396,1195,2026-08-04 21:25:00,2375.15,GBP,Uber,Dining,Transaction authorized for customer 1195 at 21:25
+50397,1107,2026-04-07 14:04:00,3074.01,GBP,Tesco,Electronics,Transaction authorized for customer 1107 at 14:04
+50398,1132,2026-07-11 08:44:00,4541.39,GBP,British Airways,Electronics,Transaction authorized for customer 1132 at 08:44
+50399,1125,2026-03-25 18:00:00,4214.53,GBP,Tesco,Dining,Transaction authorized for customer 1125 at 18:00
+50400,1118,2026-06-12 21:44:00,1738.98,GBP,Tesco,Utilities,Transaction authorized for customer 1118 at 21:44
+50401,1102,2026-02-25 13:52:00,1029.45,GBP,Uber,Travel,Transaction authorized for customer 1102 at 13:52
+50402,1073,2026-03-28 17:36:00,635.56,GBP,Shell,Travel,Transaction authorized for customer 1073 at 17:36
+50403,1175,2026-07-15 01:02:00,485.19,GBP,Shell,Groceries,Transaction authorized for customer 1175 at 01:02
+50404,1032,2026-08-08 05:28:00,2215.47,GBP,Netflix,Entertainment,Transaction authorized for customer 1032 at 05:28
+50405,1177,2026-02-03 20:19:00,773.14,GBP,Uber,Groceries,Transaction authorized for customer 1177 at 20:19
+50406,1168,2026-04-03 08:05:00,1805.01,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1168 at 08:05
+50407,1102,2026-06-10 09:46:00,3393.04,GBP,Apple Store,Electronics,Transaction authorized for customer 1102 at 09:46
+50408,1168,2026-01-24 22:06:00,7.77,GBP,Shell,Groceries,Transaction authorized for customer 1168 at 22:06
+50409,1034,2026-06-01 07:33:00,3298.72,GBP,Amazon UK,Groceries,Transaction authorized for customer 1034 at 07:33
+50410,1179,2026-03-29 03:55:00,2049.67,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1179 at 03:55
+50411,1019,2026-02-28 12:05:00,3544.88,GBP,Tesco,Groceries,Transaction authorized for customer 1019 at 12:05
+50412,1081,2026-04-05 09:08:00,1857.74,GBP,Sainsbury's,Dining,Transaction authorized for customer 1081 at 09:08
+50413,1174,2026-02-06 02:33:00,2733.05,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1174 at 02:33
+50414,1090,2026-07-04 06:40:00,3629.73,GBP,Netflix,Utilities,Transaction authorized for customer 1090 at 06:40
+50415,1176,2026-04-24 06:05:00,4348.73,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1176 at 06:05
+50416,1151,2026-07-06 12:22:00,4671.85,GBP,British Airways,Entertainment,Transaction authorized for customer 1151 at 12:22
+50417,1064,2026-03-12 20:05:00,1205.49,GBP,Uber,Dining,Transaction authorized for customer 1064 at 20:05
+50418,1007,2026-08-06 21:56:00,1464.75,GBP,Apple Store,Dining,Transaction authorized for customer 1007 at 21:56
+50419,1101,2026-03-17 20:03:00,3801.98,GBP,Apple Store,Electronics,Transaction authorized for customer 1101 at 20:03
+50420,1099,2026-01-29 07:31:00,3095.6,GBP,Tesco,Utilities,Transaction authorized for customer 1099 at 07:31
+50421,1004,2026-04-03 10:08:00,1877.7,GBP,Netflix,Travel,Transaction authorized for customer 1004 at 10:08
+50422,1140,2026-06-24 05:48:00,2285.74,GBP,Tesco,Groceries,Transaction authorized for customer 1140 at 05:48
+50423,1151,2026-01-18 00:16:00,1048.31,GBP,Amazon UK,Electronics,Transaction authorized for customer 1151 at 00:16
+50424,1130,2026-03-15 20:45:00,2431.33,GBP,Netflix,Electronics,Transaction authorized for customer 1130 at 20:45
+50425,1180,2026-04-13 02:40:00,2603.5,GBP,Sainsbury's,Travel,Transaction authorized for customer 1180 at 02:40
+50426,1022,2026-03-21 02:32:00,4466.68,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1022 at 02:32
+50427,1084,2026-04-11 18:40:00,3702.23,GBP,Tesco,Travel,Transaction authorized for customer 1084 at 18:40
+50428,1179,2026-04-22 23:54:00,1159.29,GBP,Apple Store,Groceries,Transaction authorized for customer 1179 at 23:54
+50429,1112,2026-01-30 14:39:00,2953.82,GBP,Uber,Dining,Transaction authorized for customer 1112 at 14:39
+50430,1190,2026-06-18 23:11:00,581.5,GBP,Sainsbury's,Dining,Transaction authorized for customer 1190 at 23:11
+50431,1003,2026-02-11 15:22:00,2537.77,GBP,Uber,Entertainment,Transaction authorized for customer 1003 at 15:22
+50432,1096,2026-02-02 23:49:00,4236.6,GBP,Tesco,Groceries,Transaction authorized for customer 1096 at 23:49
+50433,1086,2026-07-26 13:17:00,2541.88,GBP,Uber,Dining,Transaction authorized for customer 1086 at 13:17
+50434,1148,2026-06-10 02:31:00,2209.07,GBP,British Airways,Groceries,Transaction authorized for customer 1148 at 02:31
+50435,1128,2026-08-08 18:10:00,1784.87,GBP,Uber,Groceries,Transaction authorized for customer 1128 at 18:10
+50436,1147,2026-06-22 23:07:00,1109.69,GBP,Amazon UK,Groceries,Transaction authorized for customer 1147 at 23:07
+50437,1004,2026-03-04 01:30:00,1766.88,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1004 at 01:30
+50438,1010,2026-05-22 22:47:00,3181.02,GBP,Apple Store,Travel,Transaction authorized for customer 1010 at 22:47
+50439,1064,2026-04-17 23:20:00,1317.42,GBP,Tesco,Utilities,Transaction authorized for customer 1064 at 23:20
+50440,1096,2026-01-31 16:43:00,4374.66,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1096 at 16:43
+50441,1133,2026-01-12 12:04:00,4253.72,GBP,Uber,Travel,Transaction authorized for customer 1133 at 12:04
+50442,1084,2026-01-23 17:29:00,41.13,GBP,Apple Store,Travel,Transaction authorized for customer 1084 at 17:29
+50443,1145,2026-07-20 09:47:00,3021.12,GBP,Shell,Travel,Transaction authorized for customer 1145 at 09:47
+50444,1152,2026-05-07 06:46:00,4367.4,GBP,Apple Store,Entertainment,Transaction authorized for customer 1152 at 06:46
+50445,1002,2026-04-15 00:14:00,2627.64,GBP,Amazon UK,Travel,Transaction authorized for customer 1002 at 00:14
+50446,1001,2026-07-14 21:24:00,4118.06,GBP,Uber,Groceries,Transaction authorized for customer 1001 at 21:24
+50447,1053,2026-05-16 07:26:00,2387.61,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1053 at 07:26
+50448,1183,2026-03-13 02:02:00,4468.38,GBP,Netflix,Dining,Transaction authorized for customer 1183 at 02:02
+50449,1096,2026-04-28 23:05:00,2817.79,GBP,Sainsbury's,Dining,Transaction authorized for customer 1096 at 23:05
+50450,1101,2026-01-20 18:36:00,304.42,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1101 at 18:36
+50451,1075,2026-03-08 10:59:00,3884.46,GBP,British Airways,Travel,Transaction authorized for customer 1075 at 10:59
+50452,1116,2026-03-11 07:04:00,4576.38,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1116 at 07:04
+50453,1028,2026-02-09 03:10:00,2181.77,GBP,British Airways,Electronics,Transaction authorized for customer 1028 at 03:10
+50454,1031,2026-05-18 11:49:00,1009.02,GBP,Uber,Electronics,Transaction authorized for customer 1031 at 11:49
+50455,1068,2026-08-07 03:05:00,766.54,GBP,Uber,Dining,Transaction authorized for customer 1068 at 03:05
+50456,1179,2026-06-04 01:13:00,4054.65,GBP,British Airways,Entertainment,Transaction authorized for customer 1179 at 01:13
+50457,1024,2026-07-02 07:22:00,1923.3,GBP,Amazon UK,Dining,Transaction authorized for customer 1024 at 07:22
+50458,1077,2026-03-08 05:01:00,4617.79,GBP,Shell,Utilities,Transaction authorized for customer 1077 at 05:01
+50459,1192,2026-05-21 07:06:00,2242.25,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1192 at 07:06
+50460,1004,2026-01-16 07:08:00,962.95,GBP,Netflix,Travel,Transaction authorized for customer 1004 at 07:08
+50461,1176,2026-06-11 20:05:00,2825.31,GBP,Uber,Groceries,Transaction authorized for customer 1176 at 20:05
+50462,1006,2026-01-17 06:57:00,3133.92,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1006 at 06:57
+50463,1085,2026-02-01 01:29:00,247.97,GBP,Netflix,Dining,Transaction authorized for customer 1085 at 01:29
+50464,1102,2026-05-08 00:24:00,3314.37,GBP,Sainsbury's,Travel,Transaction authorized for customer 1102 at 00:24
+50465,1055,2026-02-17 08:17:00,2164.54,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1055 at 08:17
+50466,1158,2026-06-08 19:15:00,3140.18,GBP,Shell,Electronics,Transaction authorized for customer 1158 at 19:15
+50467,1141,2026-05-03 01:05:00,1358.71,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1141 at 01:05
+50468,1052,2026-06-14 16:15:00,3060.08,GBP,Amazon UK,Electronics,Transaction authorized for customer 1052 at 16:15
+50469,1183,2026-04-02 15:34:00,3790.51,GBP,British Airways,Utilities,Transaction authorized for customer 1183 at 15:34
+50470,1129,2026-03-24 12:17:00,874.16,GBP,British Airways,Utilities,Transaction authorized for customer 1129 at 12:17
+50471,1057,2026-01-08 08:03:00,3922.45,GBP,Shell,Utilities,Transaction authorized for customer 1057 at 08:03
+50472,1092,2026-07-16 18:14:00,4723.87,GBP,Tesco,Entertainment,Transaction authorized for customer 1092 at 18:14
+50473,1169,2026-03-03 08:34:00,3959.44,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1169 at 08:34
+50474,1148,2026-08-05 12:22:00,4535.91,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1148 at 12:22
+50475,1061,2026-06-01 10:51:00,3580.46,GBP,British Airways,Utilities,Transaction authorized for customer 1061 at 10:51
+50476,1008,2026-06-30 22:22:00,4595.79,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1008 at 22:22
+50477,1049,2026-08-03 15:34:00,1500.63,GBP,Shell,Groceries,Transaction authorized for customer 1049 at 15:34
+50478,1024,2026-01-15 07:38:00,1063.18,GBP,Shell,Groceries,Transaction authorized for customer 1024 at 07:38
+50479,1085,2026-06-07 06:51:00,635.05,GBP,Sainsbury's,Travel,Transaction authorized for customer 1085 at 06:51
+50480,1016,2026-01-06 04:37:00,3418.52,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1016 at 04:37
+50481,1135,2026-08-09 11:04:00,1813.48,GBP,Netflix,Utilities,Transaction authorized for customer 1135 at 11:04
+50482,1026,2026-03-28 09:20:00,663.95,GBP,Sainsbury's,Dining,Transaction authorized for customer 1026 at 09:20
+50483,1112,2026-07-22 20:31:00,3149.4,GBP,Sainsbury's,Dining,Transaction authorized for customer 1112 at 20:31
+50484,1144,2026-06-27 19:50:00,1732.21,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1144 at 19:50
+50485,1079,2026-07-07 22:18:00,619.82,GBP,Amazon UK,Dining,Transaction authorized for customer 1079 at 22:18
+50486,1147,2026-04-11 18:02:00,885.14,GBP,British Airways,Utilities,Transaction authorized for customer 1147 at 18:02
+50487,1057,2026-06-13 18:06:00,4543.09,GBP,Sainsbury's,Travel,Transaction authorized for customer 1057 at 18:06
+50488,1191,2026-01-20 07:22:00,4764.59,GBP,Sainsbury's,Dining,Transaction authorized for customer 1191 at 07:22
+50489,1023,2026-07-30 22:42:00,3100.55,GBP,British Airways,Electronics,Transaction authorized for customer 1023 at 22:42
+50490,1003,2026-03-09 06:15:00,3362.67,GBP,British Airways,Travel,Transaction authorized for customer 1003 at 06:15
+50491,1028,2026-07-04 00:03:00,1873.33,GBP,Netflix,Entertainment,Transaction authorized for customer 1028 at 00:03
+50492,1106,2026-05-07 12:22:00,2649.35,GBP,Tesco,Electronics,Transaction authorized for customer 1106 at 12:22
+50493,1148,2026-06-16 21:14:00,790.98,GBP,Tesco,Groceries,Transaction authorized for customer 1148 at 21:14
+50494,1076,2026-01-06 10:16:00,4615.68,GBP,Tesco,Travel,Transaction authorized for customer 1076 at 10:16
+50495,1044,2026-04-07 05:46:00,366.07,GBP,Tesco,Travel,Transaction authorized for customer 1044 at 05:46
+50496,1153,2026-06-07 15:45:00,152.74,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1153 at 15:45
+50497,1112,2026-02-10 01:06:00,1607.48,GBP,Apple Store,Electronics,Transaction authorized for customer 1112 at 01:06
+50498,1179,2026-05-22 23:59:00,3541.05,GBP,Uber,Dining,Transaction authorized for customer 1179 at 23:59
+50499,1073,2026-03-18 07:06:00,243.11,GBP,Shell,Entertainment,Transaction authorized for customer 1073 at 07:06
+50500,1014,2026-04-03 00:27:00,427.28,GBP,Shell,Entertainment,Transaction authorized for customer 1014 at 00:27
+50501,1025,2026-01-07 06:10:00,3096.13,GBP,Tesco,Electronics,Transaction authorized for customer 1025 at 06:10
+50502,1030,2026-03-20 12:30:00,2373.4,GBP,Uber,Groceries,Transaction authorized for customer 1030 at 12:30
+50503,1165,2026-05-20 12:11:00,1801.02,GBP,Netflix,Travel,Transaction authorized for customer 1165 at 12:11
+50504,1048,2026-04-25 01:16:00,2134.14,GBP,Uber,Entertainment,Transaction authorized for customer 1048 at 01:16
+50505,1069,2026-05-25 01:09:00,3648.96,GBP,Tesco,Groceries,Transaction authorized for customer 1069 at 01:09
+50506,1172,2026-03-30 17:26:00,4708.0,GBP,Apple Store,Utilities,Transaction authorized for customer 1172 at 17:26
+50507,1016,2026-08-04 12:52:00,2535.72,GBP,Shell,Utilities,Transaction authorized for customer 1016 at 12:52
+50508,1061,2026-05-02 09:05:00,1916.31,GBP,Amazon UK,Utilities,Transaction authorized for customer 1061 at 09:05
+50509,1147,2026-05-13 18:43:00,4766.4,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1147 at 18:43
+50510,1194,2026-04-25 05:10:00,4715.07,GBP,Apple Store,Entertainment,Transaction authorized for customer 1194 at 05:10
+50511,1011,2026-04-19 02:43:00,2113.07,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1011 at 02:43
+50512,1067,2026-03-23 23:58:00,3916.1,GBP,Tesco,Electronics,Transaction authorized for customer 1067 at 23:58
+50513,1143,2026-04-12 17:20:00,4154.99,GBP,Shell,Groceries,Transaction authorized for customer 1143 at 17:20
+50514,1180,2026-06-09 18:33:00,3791.72,GBP,Tesco,Electronics,Transaction authorized for customer 1180 at 18:33
+50515,1039,2026-02-07 18:37:00,2827.03,GBP,Tesco,Groceries,Transaction authorized for customer 1039 at 18:37
+50516,1145,2026-07-19 03:50:00,1389.34,GBP,British Airways,Electronics,Transaction authorized for customer 1145 at 03:50
+50517,1068,2026-04-09 20:31:00,2775.38,GBP,Shell,Groceries,Transaction authorized for customer 1068 at 20:31
+50518,1045,2026-03-12 12:09:00,2999.44,GBP,Netflix,Groceries,Transaction authorized for customer 1045 at 12:09
+50519,1102,2026-03-26 22:15:00,241.44,GBP,Shell,Travel,Transaction authorized for customer 1102 at 22:15
+50520,1096,2026-01-06 10:52:00,3849.73,GBP,Uber,Travel,Transaction authorized for customer 1096 at 10:52
+50521,1126,2026-08-08 22:43:00,478.61,GBP,Apple Store,Entertainment,Transaction authorized for customer 1126 at 22:43
+50522,1077,2026-07-10 14:49:00,4005.68,GBP,Uber,Dining,Transaction authorized for customer 1077 at 14:49
+50523,1107,2026-06-04 20:05:00,913.52,GBP,Apple Store,Electronics,Transaction authorized for customer 1107 at 20:05
+50524,1190,2026-05-05 16:55:00,1815.03,GBP,Amazon UK,Utilities,Transaction authorized for customer 1190 at 16:55
+50525,1041,2026-01-17 09:45:00,2459.19,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1041 at 09:45
+50526,1146,2026-01-08 05:12:00,4244.94,GBP,Apple Store,Groceries,Transaction authorized for customer 1146 at 05:12
+50527,1064,2026-01-09 14:03:00,4452.66,GBP,Apple Store,Travel,Transaction authorized for customer 1064 at 14:03
+50528,1095,2026-07-30 14:32:00,1926.68,GBP,Tesco,Dining,Transaction authorized for customer 1095 at 14:32
+50529,1008,2026-03-03 11:31:00,2882.13,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1008 at 11:31
+50530,1151,2026-05-22 11:22:00,795.13,GBP,Uber,Dining,Transaction authorized for customer 1151 at 11:22
+50531,1177,2026-01-24 09:01:00,1876.38,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1177 at 09:01
+50532,1200,2026-02-24 07:41:00,1093.73,GBP,Apple Store,Travel,Transaction authorized for customer 1200 at 07:41
+50533,1167,2026-04-15 16:01:00,4193.79,GBP,Amazon UK,Electronics,Transaction authorized for customer 1167 at 16:01
+50534,1034,2026-06-15 05:38:00,3884.69,GBP,Apple Store,Travel,Transaction authorized for customer 1034 at 05:38
+50535,1156,2026-07-26 09:45:00,4690.15,GBP,Uber,Electronics,Transaction authorized for customer 1156 at 09:45
+50536,1097,2026-08-07 11:29:00,1224.06,GBP,Shell,Travel,Transaction authorized for customer 1097 at 11:29
+50537,1174,2026-05-14 19:25:00,2835.8,GBP,Amazon UK,Utilities,Transaction authorized for customer 1174 at 19:25
+50538,1170,2026-08-04 11:35:00,3140.49,GBP,Uber,Travel,Transaction authorized for customer 1170 at 11:35
+50539,1176,2026-01-28 15:04:00,1632.64,GBP,Uber,Dining,Transaction authorized for customer 1176 at 15:04
+50540,1084,2026-08-09 08:16:00,3183.04,GBP,Uber,Entertainment,Transaction authorized for customer 1084 at 08:16
+50541,1039,2026-05-13 07:57:00,277.72,GBP,Netflix,Dining,Transaction authorized for customer 1039 at 07:57
+50542,1082,2026-06-24 04:46:00,125.89,GBP,Shell,Travel,Transaction authorized for customer 1082 at 04:46
+50543,1067,2026-04-18 12:24:00,3573.81,GBP,Apple Store,Travel,Transaction authorized for customer 1067 at 12:24
+50544,1186,2026-07-02 07:43:00,2594.14,GBP,Shell,Dining,Transaction authorized for customer 1186 at 07:43
+50545,1092,2026-05-10 09:54:00,826.51,GBP,Sainsbury's,Travel,Transaction authorized for customer 1092 at 09:54
+50546,1025,2026-05-01 04:47:00,1256.31,GBP,Sainsbury's,Dining,Transaction authorized for customer 1025 at 04:47
+50547,1086,2026-06-17 02:14:00,1724.74,GBP,Uber,Electronics,Transaction authorized for customer 1086 at 02:14
+50548,1085,2026-04-06 08:37:00,1427.91,GBP,Tesco,Electronics,Transaction authorized for customer 1085 at 08:37
+50549,1014,2026-06-12 18:37:00,4580.0,GBP,Tesco,Electronics,Transaction authorized for customer 1014 at 18:37
+50550,1050,2026-05-09 03:55:00,3302.18,GBP,Uber,Electronics,Transaction authorized for customer 1050 at 03:55
+50551,1014,2026-08-07 04:08:00,4812.91,GBP,British Airways,Electronics,Transaction authorized for customer 1014 at 04:08
+50552,1146,2026-04-28 04:20:00,4182.95,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1146 at 04:20
+50553,1125,2026-03-27 20:11:00,1521.77,GBP,Amazon UK,Groceries,Transaction authorized for customer 1125 at 20:11
+50554,1116,2026-03-12 06:48:00,3752.25,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1116 at 06:48
+50555,1196,2026-07-19 02:08:00,2981.19,GBP,Netflix,Electronics,Transaction authorized for customer 1196 at 02:08
+50556,1110,2026-05-03 12:00:00,185.37,GBP,Apple Store,Dining,Transaction authorized for customer 1110 at 12:00
+50557,1096,2026-01-04 10:48:00,4041.58,GBP,Apple Store,Groceries,Transaction authorized for customer 1096 at 10:48
+50558,1174,2026-01-02 20:46:00,1208.67,GBP,British Airways,Travel,Transaction authorized for customer 1174 at 20:46
+50559,1034,2026-01-27 12:32:00,2856.08,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1034 at 12:32
+50560,1012,2026-03-18 09:29:00,3530.67,GBP,British Airways,Electronics,Transaction authorized for customer 1012 at 09:29
+50561,1176,2026-02-04 10:57:00,2378.64,GBP,Apple Store,Entertainment,Transaction authorized for customer 1176 at 10:57
+50562,1104,2026-01-05 07:14:00,3527.45,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1104 at 07:14
+50563,1188,2026-01-06 18:32:00,821.65,GBP,British Airways,Dining,Transaction authorized for customer 1188 at 18:32
+50564,1167,2026-07-22 01:24:00,4251.55,GBP,Uber,Utilities,Transaction authorized for customer 1167 at 01:24
+50565,1160,2026-01-13 19:03:00,3211.4,GBP,Amazon UK,Groceries,Transaction authorized for customer 1160 at 19:03
+50566,1177,2026-01-30 13:28:00,1845.78,GBP,Uber,Electronics,Transaction authorized for customer 1177 at 13:28
+50567,1180,2026-02-09 06:44:00,3326.62,GBP,Amazon UK,Travel,Transaction authorized for customer 1180 at 06:44
+50568,1108,2026-06-19 03:42:00,2524.7,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1108 at 03:42
+50569,1027,2026-05-11 23:39:00,573.22,GBP,Tesco,Groceries,Transaction authorized for customer 1027 at 23:39
+50570,1128,2026-02-20 19:12:00,3773.66,GBP,Apple Store,Travel,Transaction authorized for customer 1128 at 19:12
+50571,1181,2026-04-15 09:10:00,193.52,GBP,Shell,Entertainment,Transaction authorized for customer 1181 at 09:10
+50572,1177,2026-05-04 10:15:00,15.77,GBP,Tesco,Groceries,Transaction authorized for customer 1177 at 10:15
+50573,1147,2026-06-21 15:09:00,4604.94,GBP,Tesco,Dining,Transaction authorized for customer 1147 at 15:09
+50574,1186,2026-01-26 08:41:00,1123.05,GBP,Uber,Travel,Transaction authorized for customer 1186 at 08:41
+50575,1119,2026-01-13 03:52:00,849.37,GBP,Amazon UK,Travel,Transaction authorized for customer 1119 at 03:52
+50576,1093,2026-07-25 21:20:00,2067.51,GBP,Tesco,Groceries,Transaction authorized for customer 1093 at 21:20
+50577,1195,2026-01-12 00:54:00,673.37,GBP,Sainsbury's,Travel,Transaction authorized for customer 1195 at 00:54
+50578,1092,2026-04-23 19:17:00,4260.91,GBP,Tesco,Travel,Transaction authorized for customer 1092 at 19:17
+50579,1088,2026-02-16 03:25:00,1942.71,GBP,Shell,Travel,Transaction authorized for customer 1088 at 03:25
+50580,1099,2026-06-26 15:51:00,2046.88,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1099 at 15:51
+50581,1034,2026-06-28 23:03:00,4760.66,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1034 at 23:03
+50582,1107,2026-06-01 15:51:00,2760.45,GBP,Shell,Entertainment,Transaction authorized for customer 1107 at 15:51
+50583,1157,2026-04-08 11:39:00,142.19,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1157 at 11:39
+50584,1125,2026-01-29 13:28:00,225.35,GBP,Uber,Dining,Transaction authorized for customer 1125 at 13:28
+50585,1081,2026-01-04 22:55:00,3288.76,GBP,Apple Store,Dining,Transaction authorized for customer 1081 at 22:55
+50586,1087,2026-05-13 16:44:00,3398.56,GBP,Tesco,Electronics,Transaction authorized for customer 1087 at 16:44
+50587,1170,2026-07-06 07:30:00,1678.52,GBP,Netflix,Entertainment,Transaction authorized for customer 1170 at 07:30
+50588,1143,2026-06-06 01:00:00,3121.38,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1143 at 01:00
+50589,1121,2026-08-07 15:55:00,804.3,GBP,Shell,Travel,Transaction authorized for customer 1121 at 15:55
+50590,1062,2026-03-26 08:03:00,2459.84,GBP,Netflix,Electronics,Transaction authorized for customer 1062 at 08:03
+50591,1061,2026-01-21 14:28:00,3886.61,GBP,Shell,Groceries,Transaction authorized for customer 1061 at 14:28
+50592,1128,2026-04-25 10:07:00,4756.3,GBP,Amazon UK,Groceries,Transaction authorized for customer 1128 at 10:07
+50593,1104,2026-04-16 01:35:00,2664.26,GBP,Tesco,Utilities,Transaction authorized for customer 1104 at 01:35
+50594,1159,2026-06-13 09:56:00,2466.67,GBP,Apple Store,Dining,Transaction authorized for customer 1159 at 09:56
+50595,1172,2026-04-27 10:23:00,4003.2,GBP,Apple Store,Electronics,Transaction authorized for customer 1172 at 10:23
+50596,1085,2026-05-24 19:38:00,2296.02,GBP,British Airways,Dining,Transaction authorized for customer 1085 at 19:38
+50597,1116,2026-01-30 03:48:00,3196.57,GBP,Amazon UK,Travel,Transaction authorized for customer 1116 at 03:48
+50598,1091,2026-08-01 20:51:00,1417.89,GBP,British Airways,Dining,Transaction authorized for customer 1091 at 20:51
+50599,1028,2026-01-12 05:31:00,683.33,GBP,Netflix,Groceries,Transaction authorized for customer 1028 at 05:31
+50600,1066,2026-06-06 06:12:00,587.82,GBP,Netflix,Entertainment,Transaction authorized for customer 1066 at 06:12
+50601,1118,2026-07-31 06:45:00,1640.63,GBP,Netflix,Groceries,Transaction authorized for customer 1118 at 06:45
+50602,1163,2026-08-03 21:37:00,599.81,GBP,Shell,Electronics,Transaction authorized for customer 1163 at 21:37
+50603,1169,2026-05-31 16:08:00,4674.79,GBP,Amazon UK,Utilities,Transaction authorized for customer 1169 at 16:08
+50604,1189,2026-01-13 17:59:00,2100.55,GBP,Shell,Utilities,Transaction authorized for customer 1189 at 17:59
+50605,1200,2026-02-15 22:37:00,844.27,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1200 at 22:37
+50606,1100,2026-06-18 19:38:00,4281.37,GBP,Netflix,Electronics,Transaction authorized for customer 1100 at 19:38
+50607,1156,2026-06-27 07:17:00,1931.17,GBP,British Airways,Travel,Transaction authorized for customer 1156 at 07:17
+50608,1116,2026-07-26 04:08:00,2003.28,GBP,Uber,Dining,Transaction authorized for customer 1116 at 04:08
+50609,1141,2026-08-09 10:45:00,3574.23,GBP,Apple Store,Entertainment,Transaction authorized for customer 1141 at 10:45
+50610,1054,2026-06-09 22:18:00,3330.85,GBP,Sainsbury's,Dining,Transaction authorized for customer 1054 at 22:18
+50611,1167,2026-02-15 16:34:00,3368.18,GBP,British Airways,Dining,Transaction authorized for customer 1167 at 16:34
+50612,1030,2026-07-14 11:35:00,2331.09,GBP,Netflix,Dining,Transaction authorized for customer 1030 at 11:35
+50613,1192,2026-08-04 17:18:00,4256.07,GBP,Netflix,Groceries,Transaction authorized for customer 1192 at 17:18
+50614,1134,2026-01-28 00:24:00,706.97,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1134 at 00:24
+50615,1069,2026-07-12 05:18:00,3315.23,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1069 at 05:18
+50616,1177,2026-07-20 09:13:00,3655.55,GBP,Amazon UK,Travel,Transaction authorized for customer 1177 at 09:13
+50617,1116,2026-01-27 19:55:00,3277.11,GBP,Apple Store,Dining,Transaction authorized for customer 1116 at 19:55
+50618,1166,2026-05-24 12:15:00,2479.2,GBP,Uber,Dining,Transaction authorized for customer 1166 at 12:15
+50619,1171,2026-01-13 12:24:00,2021.8,GBP,British Airways,Utilities,Transaction authorized for customer 1171 at 12:24
+50620,1014,2026-01-04 23:16:00,986.97,GBP,Shell,Entertainment,Transaction authorized for customer 1014 at 23:16
+50621,1163,2026-06-30 22:41:00,1785.13,GBP,Apple Store,Dining,Transaction authorized for customer 1163 at 22:41
+50622,1050,2026-03-17 14:11:00,4769.79,GBP,Tesco,Entertainment,Transaction authorized for customer 1050 at 14:11
+50623,1045,2026-07-08 16:07:00,1830.97,GBP,Netflix,Travel,Transaction authorized for customer 1045 at 16:07
+50624,1143,2026-03-09 04:10:00,2833.37,GBP,Uber,Groceries,Transaction authorized for customer 1143 at 04:10
+50625,1085,2026-04-30 22:59:00,752.92,GBP,Sainsbury's,Travel,Transaction authorized for customer 1085 at 22:59
+50626,1153,2026-01-14 20:39:00,4089.62,GBP,Uber,Electronics,Transaction authorized for customer 1153 at 20:39
+50627,1147,2026-05-21 11:04:00,3803.09,GBP,British Airways,Utilities,Transaction authorized for customer 1147 at 11:04
+50628,1057,2026-02-17 16:04:00,3813.89,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1057 at 16:04
+50629,1140,2026-05-18 12:05:00,1696.23,GBP,Apple Store,Dining,Transaction authorized for customer 1140 at 12:05
+50630,1085,2026-03-26 11:18:00,1061.41,GBP,Shell,Utilities,Transaction authorized for customer 1085 at 11:18
+50631,1193,2026-06-16 00:07:00,3245.18,GBP,Shell,Entertainment,Transaction authorized for customer 1193 at 00:07
+50632,1165,2026-06-07 19:15:00,4650.75,GBP,British Airways,Electronics,Transaction authorized for customer 1165 at 19:15
+50633,1030,2026-04-09 08:34:00,3511.97,GBP,Amazon UK,Utilities,Transaction authorized for customer 1030 at 08:34
+50634,1198,2026-04-06 16:51:00,2468.6,GBP,Shell,Groceries,Transaction authorized for customer 1198 at 16:51
+50635,1076,2026-06-16 06:20:00,2493.6,GBP,Tesco,Entertainment,Transaction authorized for customer 1076 at 06:20
+50636,1198,2026-05-18 17:00:00,3041.56,GBP,Apple Store,Dining,Transaction authorized for customer 1198 at 17:00
+50637,1162,2026-07-18 06:55:00,3325.0,GBP,Tesco,Entertainment,Transaction authorized for customer 1162 at 06:55
+50638,1138,2026-08-01 22:56:00,4734.75,GBP,Netflix,Dining,Transaction authorized for customer 1138 at 22:56
+50639,1019,2026-07-11 21:09:00,117.64,GBP,British Airways,Groceries,Transaction authorized for customer 1019 at 21:09
+50640,1023,2026-01-19 01:11:00,3852.46,GBP,Tesco,Utilities,Transaction authorized for customer 1023 at 01:11
+50641,1059,2026-03-08 13:24:00,2189.33,GBP,Netflix,Electronics,Transaction authorized for customer 1059 at 13:24
+50642,1081,2026-01-05 12:43:00,575.99,GBP,Amazon UK,Dining,Transaction authorized for customer 1081 at 12:43
+50643,1185,2026-06-08 02:48:00,3618.5,GBP,Amazon UK,Dining,Transaction authorized for customer 1185 at 02:48
+50644,1019,2026-04-02 16:06:00,1407.48,GBP,Uber,Utilities,Transaction authorized for customer 1019 at 16:06
+50645,1023,2026-03-14 14:24:00,1917.81,GBP,Amazon UK,Electronics,Transaction authorized for customer 1023 at 14:24
+50646,1041,2026-05-17 07:08:00,3622.39,GBP,Uber,Dining,Transaction authorized for customer 1041 at 07:08
+50647,1037,2026-03-18 21:56:00,4433.93,GBP,British Airways,Groceries,Transaction authorized for customer 1037 at 21:56
+50648,1142,2026-05-23 04:07:00,205.0,GBP,Netflix,Utilities,Transaction authorized for customer 1142 at 04:07
+50649,1141,2026-01-22 09:13:00,3629.87,GBP,British Airways,Entertainment,Transaction authorized for customer 1141 at 09:13
+50650,1106,2026-06-15 16:09:00,782.73,GBP,Apple Store,Utilities,Transaction authorized for customer 1106 at 16:09
+50651,1065,2026-02-19 03:11:00,3255.07,GBP,Amazon UK,Utilities,Transaction authorized for customer 1065 at 03:11
+50652,1119,2026-06-15 17:04:00,1411.44,GBP,Tesco,Travel,Transaction authorized for customer 1119 at 17:04
+50653,1026,2026-02-20 23:37:00,2364.16,GBP,British Airways,Travel,Transaction authorized for customer 1026 at 23:37
+50654,1033,2026-06-21 20:15:00,487.47,GBP,Tesco,Entertainment,Transaction authorized for customer 1033 at 20:15
+50655,1082,2026-05-05 14:21:00,2990.22,GBP,Uber,Dining,Transaction authorized for customer 1082 at 14:21
+50656,1150,2026-02-09 18:36:00,1769.38,GBP,British Airways,Electronics,Transaction authorized for customer 1150 at 18:36
+50657,1044,2026-01-02 10:15:00,3810.99,GBP,Netflix,Travel,Transaction authorized for customer 1044 at 10:15
+50658,1093,2026-02-04 21:46:00,1609.75,GBP,Shell,Electronics,Transaction authorized for customer 1093 at 21:46
+50659,1115,2026-04-02 09:31:00,2676.73,GBP,Sainsbury's,Dining,Transaction authorized for customer 1115 at 09:31
+50660,1156,2026-01-21 08:54:00,4008.69,GBP,Apple Store,Travel,Transaction authorized for customer 1156 at 08:54
+50661,1188,2026-06-10 02:46:00,368.0,GBP,Amazon UK,Utilities,Transaction authorized for customer 1188 at 02:46
+50662,1162,2026-01-08 18:37:00,1966.39,GBP,Apple Store,Groceries,Transaction authorized for customer 1162 at 18:37
+50663,1142,2026-03-08 17:57:00,4843.83,GBP,Shell,Dining,Transaction authorized for customer 1142 at 17:57
+50664,1199,2026-02-08 11:25:00,1084.98,GBP,Uber,Entertainment,Transaction authorized for customer 1199 at 11:25
+50665,1119,2026-05-09 16:05:00,1925.92,GBP,Amazon UK,Dining,Transaction authorized for customer 1119 at 16:05
+50666,1062,2026-08-06 19:43:00,806.43,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1062 at 19:43
+50667,1041,2026-02-15 18:36:00,3199.01,GBP,Sainsbury's,Dining,Transaction authorized for customer 1041 at 18:36
+50668,1188,2026-05-04 11:02:00,1063.23,GBP,Shell,Entertainment,Transaction authorized for customer 1188 at 11:02
+50669,1017,2026-03-09 11:14:00,210.01,GBP,Apple Store,Utilities,Transaction authorized for customer 1017 at 11:14
+50670,1093,2026-04-10 15:58:00,2206.38,GBP,Amazon UK,Groceries,Transaction authorized for customer 1093 at 15:58
+50671,1167,2026-03-24 03:45:00,4697.02,GBP,Uber,Dining,Transaction authorized for customer 1167 at 03:45
+50672,1068,2026-05-29 17:36:00,845.24,GBP,Netflix,Travel,Transaction authorized for customer 1068 at 17:36
+50673,1151,2026-06-17 02:33:00,1222.07,GBP,Apple Store,Utilities,Transaction authorized for customer 1151 at 02:33
+50674,1104,2026-04-01 11:31:00,3844.91,GBP,Amazon UK,Utilities,Transaction authorized for customer 1104 at 11:31
+50675,1036,2026-04-23 05:14:00,376.19,GBP,Uber,Entertainment,Transaction authorized for customer 1036 at 05:14
+50676,1039,2026-02-17 05:23:00,2920.79,GBP,Tesco,Dining,Transaction authorized for customer 1039 at 05:23
+50677,1059,2026-04-17 10:46:00,551.91,GBP,Shell,Electronics,Transaction authorized for customer 1059 at 10:46
+50678,1054,2026-06-01 05:41:00,4042.24,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1054 at 05:41
+50679,1012,2026-02-02 18:37:00,783.57,GBP,Amazon UK,Utilities,Transaction authorized for customer 1012 at 18:37
+50680,1038,2026-01-15 05:16:00,4474.06,GBP,Netflix,Utilities,Transaction authorized for customer 1038 at 05:16
+50681,1145,2026-06-13 00:56:00,3490.51,GBP,Uber,Groceries,Transaction authorized for customer 1145 at 00:56
+50682,1056,2026-04-25 19:30:00,4206.75,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1056 at 19:30
+50683,1106,2026-06-03 04:50:00,2826.88,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1106 at 04:50
+50684,1169,2026-05-11 08:10:00,3513.0,GBP,British Airways,Electronics,Transaction authorized for customer 1169 at 08:10
+50685,1153,2026-06-01 02:14:00,1835.88,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1153 at 02:14
+50686,1005,2026-02-21 16:55:00,4410.52,GBP,Netflix,Entertainment,Transaction authorized for customer 1005 at 16:55
+50687,1156,2026-01-25 05:30:00,4373.05,GBP,Amazon UK,Utilities,Transaction authorized for customer 1156 at 05:30
+50688,1129,2026-07-12 03:05:00,2340.16,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1129 at 03:05
+50689,1139,2026-07-31 00:57:00,4548.17,GBP,Netflix,Utilities,Transaction authorized for customer 1139 at 00:57
+50690,1108,2026-04-05 01:44:00,2570.79,GBP,Apple Store,Electronics,Transaction authorized for customer 1108 at 01:44
+50691,1197,2026-04-08 11:37:00,3902.9,GBP,Tesco,Electronics,Transaction authorized for customer 1197 at 11:37
+50692,1035,2026-03-07 15:49:00,1129.61,GBP,Tesco,Travel,Transaction authorized for customer 1035 at 15:49
+50693,1154,2026-05-20 13:16:00,918.78,GBP,Amazon UK,Utilities,Transaction authorized for customer 1154 at 13:16
+50694,1134,2026-01-31 16:00:00,1820.46,GBP,Apple Store,Dining,Transaction authorized for customer 1134 at 16:00
+50695,1081,2026-04-15 11:06:00,752.79,GBP,Uber,Travel,Transaction authorized for customer 1081 at 11:06
+50696,1138,2026-04-19 18:23:00,2968.59,GBP,Netflix,Entertainment,Transaction authorized for customer 1138 at 18:23
+50697,1106,2026-05-22 17:30:00,868.84,GBP,Shell,Travel,Transaction authorized for customer 1106 at 17:30
+50698,1079,2026-05-28 11:49:00,3422.39,GBP,Sainsbury's,Dining,Transaction authorized for customer 1079 at 11:49
+50699,1031,2026-07-11 07:28:00,3798.62,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1031 at 07:28
+50700,1055,2026-05-11 12:50:00,1643.08,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1055 at 12:50
+50701,1100,2026-06-12 00:51:00,444.05,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1100 at 00:51
+50702,1154,2026-04-22 02:04:00,1277.84,GBP,British Airways,Groceries,Transaction authorized for customer 1154 at 02:04
+50703,1156,2026-01-10 23:24:00,4514.0,GBP,Netflix,Utilities,Transaction authorized for customer 1156 at 23:24
+50704,1168,2026-05-14 09:45:00,4673.21,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1168 at 09:45
+50705,1164,2026-05-07 14:00:00,980.28,GBP,Uber,Entertainment,Transaction authorized for customer 1164 at 14:00
+50706,1009,2026-07-20 19:32:00,2502.91,GBP,Apple Store,Utilities,Transaction authorized for customer 1009 at 19:32
+50707,1044,2026-06-22 01:23:00,1162.3,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1044 at 01:23
+50708,1023,2026-03-12 12:22:00,3248.69,GBP,Netflix,Utilities,Transaction authorized for customer 1023 at 12:22
+50709,1052,2026-05-13 00:47:00,3413.31,GBP,Tesco,Utilities,Transaction authorized for customer 1052 at 00:47
+50710,1073,2026-07-05 17:58:00,2828.26,GBP,British Airways,Travel,Transaction authorized for customer 1073 at 17:58
+50711,1058,2026-06-05 06:29:00,4509.29,GBP,Amazon UK,Travel,Transaction authorized for customer 1058 at 06:29
+50712,1045,2026-04-15 16:06:00,2710.46,GBP,Uber,Travel,Transaction authorized for customer 1045 at 16:06
+50713,1030,2026-07-25 16:16:00,4249.46,GBP,Uber,Dining,Transaction authorized for customer 1030 at 16:16
+50714,1114,2026-04-07 18:30:00,3734.92,GBP,British Airways,Electronics,Transaction authorized for customer 1114 at 18:30
+50715,1175,2026-04-28 18:55:00,135.08,GBP,Tesco,Travel,Transaction authorized for customer 1175 at 18:55
+50716,1018,2026-04-08 20:50:00,4821.87,GBP,Apple Store,Travel,Transaction authorized for customer 1018 at 20:50
+50717,1106,2026-04-01 16:34:00,49.63,GBP,Uber,Entertainment,Transaction authorized for customer 1106 at 16:34
+50718,1074,2026-01-24 12:43:00,3632.25,GBP,British Airways,Groceries,Transaction authorized for customer 1074 at 12:43
+50719,1142,2026-02-15 15:20:00,1716.28,GBP,Uber,Entertainment,Transaction authorized for customer 1142 at 15:20
+50720,1192,2026-06-24 06:31:00,3575.65,GBP,Apple Store,Dining,Transaction authorized for customer 1192 at 06:31
+50721,1062,2026-03-09 06:14:00,985.41,GBP,Apple Store,Utilities,Transaction authorized for customer 1062 at 06:14
+50722,1092,2026-02-09 03:07:00,4463.11,GBP,Shell,Utilities,Transaction authorized for customer 1092 at 03:07
+50723,1002,2026-07-15 17:02:00,4113.23,GBP,British Airways,Utilities,Transaction authorized for customer 1002 at 17:02
+50724,1081,2026-05-07 18:55:00,1334.27,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1081 at 18:55
+50725,1072,2026-04-12 07:48:00,2797.88,GBP,Amazon UK,Utilities,Transaction authorized for customer 1072 at 07:48
+50726,1109,2026-05-03 17:02:00,2438.25,GBP,Netflix,Dining,Transaction authorized for customer 1109 at 17:02
+50727,1199,2026-02-14 14:07:00,3387.24,GBP,Shell,Travel,Transaction authorized for customer 1199 at 14:07
+50728,1177,2026-01-03 00:43:00,1024.12,GBP,Tesco,Travel,Transaction authorized for customer 1177 at 00:43
+50729,1093,2026-06-06 08:11:00,2661.66,GBP,Apple Store,Travel,Transaction authorized for customer 1093 at 08:11
+50730,1121,2026-06-06 10:23:00,894.02,GBP,Netflix,Entertainment,Transaction authorized for customer 1121 at 10:23
+50731,1108,2026-06-29 11:23:00,4143.85,GBP,Uber,Electronics,Transaction authorized for customer 1108 at 11:23
+50732,1047,2026-05-27 04:36:00,3327.94,GBP,Tesco,Dining,Transaction authorized for customer 1047 at 04:36
+50733,1070,2026-07-25 07:35:00,2097.68,GBP,Netflix,Entertainment,Transaction authorized for customer 1070 at 07:35
+50734,1038,2026-07-24 23:09:00,2295.3,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1038 at 23:09
+50735,1108,2026-05-08 04:57:00,4119.92,GBP,British Airways,Electronics,Transaction authorized for customer 1108 at 04:57
+50736,1077,2026-03-06 17:54:00,2755.08,GBP,Netflix,Groceries,Transaction authorized for customer 1077 at 17:54
+50737,1177,2026-02-11 01:13:00,3947.48,GBP,Shell,Dining,Transaction authorized for customer 1177 at 01:13
+50738,1025,2026-04-26 23:21:00,1261.73,GBP,British Airways,Utilities,Transaction authorized for customer 1025 at 23:21
+50739,1143,2026-07-27 08:22:00,98.65,GBP,Tesco,Travel,Transaction authorized for customer 1143 at 08:22
+50740,1174,2026-06-05 06:36:00,2794.15,GBP,Sainsbury's,Travel,Transaction authorized for customer 1174 at 06:36
+50741,1091,2026-03-25 21:32:00,2365.63,GBP,Shell,Groceries,Transaction authorized for customer 1091 at 21:32
+50742,1098,2026-06-07 09:29:00,3064.72,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1098 at 09:29
+50743,1164,2026-07-26 10:26:00,3062.6,GBP,Netflix,Groceries,Transaction authorized for customer 1164 at 10:26
+50744,1021,2026-02-11 10:14:00,1522.1,GBP,Uber,Dining,Transaction authorized for customer 1021 at 10:14
+50745,1069,2026-06-04 20:25:00,1317.38,GBP,Shell,Travel,Transaction authorized for customer 1069 at 20:25
+50746,1192,2026-05-31 16:28:00,2009.31,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1192 at 16:28
+50747,1033,2026-07-06 07:42:00,1222.36,GBP,Tesco,Entertainment,Transaction authorized for customer 1033 at 07:42
+50748,1043,2026-04-12 03:06:00,311.73,GBP,Shell,Utilities,Transaction authorized for customer 1043 at 03:06
+50749,1014,2026-01-07 12:33:00,3710.82,GBP,Tesco,Groceries,Transaction authorized for customer 1014 at 12:33
+50750,1068,2026-06-08 04:05:00,3176.8,GBP,Netflix,Travel,Transaction authorized for customer 1068 at 04:05
+50751,1059,2026-03-05 23:18:00,2150.72,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1059 at 23:18
+50752,1135,2026-08-03 05:01:00,172.91,GBP,British Airways,Travel,Transaction authorized for customer 1135 at 05:01
+50753,1122,2026-04-30 17:59:00,1323.03,GBP,Shell,Entertainment,Transaction authorized for customer 1122 at 17:59
+50754,1179,2026-05-19 05:37:00,2899.29,GBP,Netflix,Utilities,Transaction authorized for customer 1179 at 05:37
+50755,1164,2026-06-13 17:19:00,4408.5,GBP,Shell,Utilities,Transaction authorized for customer 1164 at 17:19
+50756,1059,2026-07-26 02:28:00,1494.89,GBP,Netflix,Travel,Transaction authorized for customer 1059 at 02:28
+50757,1040,2026-03-19 00:00:00,2539.28,GBP,Sainsbury's,Travel,Transaction authorized for customer 1040 at 00:00
+50758,1074,2026-05-01 17:00:00,3336.46,GBP,Shell,Electronics,Transaction authorized for customer 1074 at 17:00
+50759,1077,2026-01-03 13:51:00,1422.44,GBP,Apple Store,Groceries,Transaction authorized for customer 1077 at 13:51
+50760,1141,2026-04-06 06:26:00,4278.78,GBP,Netflix,Electronics,Transaction authorized for customer 1141 at 06:26
+50761,1064,2026-02-11 22:47:00,3133.94,GBP,Netflix,Entertainment,Transaction authorized for customer 1064 at 22:47
+50762,1068,2026-01-21 13:40:00,1163.78,GBP,Uber,Travel,Transaction authorized for customer 1068 at 13:40
+50763,1167,2026-07-10 17:51:00,1305.61,GBP,Apple Store,Groceries,Transaction authorized for customer 1167 at 17:51
+50764,1047,2026-02-04 09:07:00,3089.84,GBP,Shell,Travel,Transaction authorized for customer 1047 at 09:07
+50765,1180,2026-06-09 15:12:00,1556.82,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1180 at 15:12
+50766,1137,2026-01-06 05:06:00,1370.05,GBP,Sainsbury's,Dining,Transaction authorized for customer 1137 at 05:06
+50767,1113,2026-07-06 00:14:00,439.73,GBP,Amazon UK,Electronics,Transaction authorized for customer 1113 at 00:14
+50768,1056,2026-03-29 13:19:00,3811.3,GBP,Shell,Travel,Transaction authorized for customer 1056 at 13:19
+50769,1119,2026-06-28 01:21:00,391.38,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1119 at 01:21
+50770,1069,2026-07-18 12:04:00,2635.62,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1069 at 12:04
+50771,1065,2026-07-29 12:53:00,63.65,GBP,Apple Store,Electronics,Transaction authorized for customer 1065 at 12:53
+50772,1198,2026-04-24 07:47:00,4823.51,GBP,Apple Store,Electronics,Transaction authorized for customer 1198 at 07:47
+50773,1189,2026-07-17 03:33:00,3230.97,GBP,Apple Store,Electronics,Transaction authorized for customer 1189 at 03:33
+50774,1100,2026-06-24 09:59:00,1568.55,GBP,Amazon UK,Dining,Transaction authorized for customer 1100 at 09:59
+50775,1141,2026-05-14 03:16:00,2335.26,GBP,Uber,Entertainment,Transaction authorized for customer 1141 at 03:16
+50776,1093,2026-01-14 21:13:00,4720.45,GBP,Apple Store,Dining,Transaction authorized for customer 1093 at 21:13
+50777,1112,2026-03-25 00:10:00,3853.31,GBP,Tesco,Electronics,Transaction authorized for customer 1112 at 00:10
+50778,1063,2026-01-03 01:37:00,3800.4,GBP,Shell,Dining,Transaction authorized for customer 1063 at 01:37
+50779,1153,2026-02-09 11:49:00,436.25,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1153 at 11:49
+50780,1024,2026-06-25 19:21:00,4514.79,GBP,Amazon UK,Groceries,Transaction authorized for customer 1024 at 19:21
+50781,1092,2026-06-15 04:44:00,2602.47,GBP,Tesco,Entertainment,Transaction authorized for customer 1092 at 04:44
+50782,1125,2026-03-01 10:35:00,3825.05,GBP,British Airways,Electronics,Transaction authorized for customer 1125 at 10:35
+50783,1188,2026-02-19 00:44:00,1833.73,GBP,Sainsbury's,Travel,Transaction authorized for customer 1188 at 00:44
+50784,1011,2026-05-05 22:28:00,2712.37,GBP,Shell,Entertainment,Transaction authorized for customer 1011 at 22:28
+50785,1146,2026-02-17 17:22:00,1571.54,GBP,Shell,Travel,Transaction authorized for customer 1146 at 17:22
+50786,1154,2026-08-09 17:10:00,336.38,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1154 at 17:10
+50787,1076,2026-07-29 08:34:00,1782.08,GBP,Amazon UK,Dining,Transaction authorized for customer 1076 at 08:34
+50788,1130,2026-04-08 23:11:00,4282.51,GBP,British Airways,Utilities,Transaction authorized for customer 1130 at 23:11
+50789,1062,2026-03-24 23:04:00,3193.56,GBP,Netflix,Entertainment,Transaction authorized for customer 1062 at 23:04
+50790,1135,2026-06-24 15:49:00,2675.74,GBP,Uber,Travel,Transaction authorized for customer 1135 at 15:49
+50791,1105,2026-06-14 10:07:00,469.1,GBP,Tesco,Groceries,Transaction authorized for customer 1105 at 10:07
+50792,1034,2026-02-15 01:12:00,521.45,GBP,Apple Store,Groceries,Transaction authorized for customer 1034 at 01:12
+50793,1009,2026-05-27 20:53:00,1886.23,GBP,Shell,Utilities,Transaction authorized for customer 1009 at 20:53
+50794,1160,2026-06-29 18:16:00,240.44,GBP,Apple Store,Utilities,Transaction authorized for customer 1160 at 18:16
+50795,1184,2026-01-19 00:59:00,4467.22,GBP,Shell,Groceries,Transaction authorized for customer 1184 at 00:59
+50796,1120,2026-07-25 20:03:00,1752.09,GBP,Netflix,Travel,Transaction authorized for customer 1120 at 20:03
+50797,1182,2026-01-15 19:17:00,2566.93,GBP,Tesco,Travel,Transaction authorized for customer 1182 at 19:17
+50798,1020,2026-02-25 16:06:00,493.19,GBP,Apple Store,Utilities,Transaction authorized for customer 1020 at 16:06
+50799,1099,2026-02-18 06:33:00,3186.71,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1099 at 06:33
+50800,1192,2026-05-23 13:47:00,513.98,GBP,British Airways,Dining,Transaction authorized for customer 1192 at 13:47
+50801,1118,2026-06-29 21:27:00,4281.99,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1118 at 21:27
+50802,1141,2026-04-13 16:21:00,3189.89,GBP,Shell,Travel,Transaction authorized for customer 1141 at 16:21
+50803,1081,2026-05-21 10:54:00,1804.41,GBP,Netflix,Dining,Transaction authorized for customer 1081 at 10:54
+50804,1083,2026-06-05 07:36:00,2647.42,GBP,Netflix,Utilities,Transaction authorized for customer 1083 at 07:36
+50805,1191,2026-03-07 11:28:00,2171.76,GBP,Netflix,Groceries,Transaction authorized for customer 1191 at 11:28
+50806,1186,2026-01-09 09:38:00,81.53,GBP,Sainsbury's,Travel,Transaction authorized for customer 1186 at 09:38
+50807,1002,2026-03-18 07:13:00,4150.6,GBP,Amazon UK,Dining,Transaction authorized for customer 1002 at 07:13
+50808,1071,2026-05-22 16:35:00,2768.81,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1071 at 16:35
+50809,1010,2026-04-28 11:09:00,673.43,GBP,British Airways,Utilities,Transaction authorized for customer 1010 at 11:09
+50810,1064,2026-03-01 08:51:00,1458.22,GBP,Netflix,Utilities,Transaction authorized for customer 1064 at 08:51
+50811,1056,2026-07-07 02:46:00,1576.44,GBP,Shell,Entertainment,Transaction authorized for customer 1056 at 02:46
+50812,1125,2026-07-31 22:44:00,2795.79,GBP,Tesco,Utilities,Transaction authorized for customer 1125 at 22:44
+50813,1165,2026-03-18 01:46:00,3920.93,GBP,Netflix,Groceries,Transaction authorized for customer 1165 at 01:46
+50814,1200,2026-01-15 10:22:00,4267.29,GBP,Netflix,Electronics,Transaction authorized for customer 1200 at 10:22
+50815,1031,2026-07-17 07:47:00,3166.85,GBP,Amazon UK,Dining,Transaction authorized for customer 1031 at 07:47
+50816,1200,2026-06-11 12:03:00,1479.94,GBP,Amazon UK,Travel,Transaction authorized for customer 1200 at 12:03
+50817,1139,2026-05-25 04:20:00,2437.89,GBP,Apple Store,Entertainment,Transaction authorized for customer 1139 at 04:20
+50818,1013,2026-06-22 23:25:00,4709.62,GBP,Tesco,Entertainment,Transaction authorized for customer 1013 at 23:25
+50819,1111,2026-03-16 12:09:00,643.29,GBP,Tesco,Electronics,Transaction authorized for customer 1111 at 12:09
+50820,1147,2026-07-10 01:35:00,1937.58,GBP,Tesco,Electronics,Transaction authorized for customer 1147 at 01:35
+50821,1129,2026-04-22 22:08:00,3696.45,GBP,Shell,Utilities,Transaction authorized for customer 1129 at 22:08
+50822,1051,2026-05-05 12:41:00,2772.03,GBP,Apple Store,Entertainment,Transaction authorized for customer 1051 at 12:41
+50823,1019,2026-03-10 13:20:00,3321.77,GBP,Tesco,Groceries,Transaction authorized for customer 1019 at 13:20
+50824,1172,2026-04-16 13:23:00,1690.92,GBP,British Airways,Travel,Transaction authorized for customer 1172 at 13:23
+50825,1153,2026-06-17 00:49:00,1480.11,GBP,British Airways,Utilities,Transaction authorized for customer 1153 at 00:49
+50826,1114,2026-06-09 04:28:00,220.04,GBP,Apple Store,Entertainment,Transaction authorized for customer 1114 at 04:28
+50827,1176,2026-04-06 04:48:00,3533.84,GBP,Tesco,Groceries,Transaction authorized for customer 1176 at 04:48
+50828,1190,2026-01-14 07:39:00,4494.82,GBP,Uber,Groceries,Transaction authorized for customer 1190 at 07:39
+50829,1088,2026-06-27 03:19:00,2184.17,GBP,Amazon UK,Travel,Transaction authorized for customer 1088 at 03:19
+50830,1054,2026-07-09 17:13:00,990.43,GBP,Uber,Utilities,Transaction authorized for customer 1054 at 17:13
+50831,1124,2026-06-09 23:09:00,3371.86,GBP,Amazon UK,Electronics,Transaction authorized for customer 1124 at 23:09
+50832,1150,2026-06-19 16:02:00,1240.82,GBP,Amazon UK,Travel,Transaction authorized for customer 1150 at 16:02
+50833,1052,2026-07-22 22:39:00,1317.54,GBP,Shell,Dining,Transaction authorized for customer 1052 at 22:39
+50834,1003,2026-01-18 12:42:00,1317.68,GBP,British Airways,Groceries,Transaction authorized for customer 1003 at 12:42
+50835,1005,2026-03-16 20:24:00,1123.09,GBP,Netflix,Utilities,Transaction authorized for customer 1005 at 20:24
+50836,1182,2026-01-26 10:31:00,4204.18,GBP,Tesco,Entertainment,Transaction authorized for customer 1182 at 10:31
+50837,1051,2026-05-09 14:35:00,4492.98,GBP,Amazon UK,Groceries,Transaction authorized for customer 1051 at 14:35
+50838,1064,2026-05-16 09:21:00,2377.45,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1064 at 09:21
+50839,1089,2026-06-25 11:22:00,3033.31,GBP,Apple Store,Utilities,Transaction authorized for customer 1089 at 11:22
+50840,1071,2026-07-27 01:40:00,1251.6,GBP,Netflix,Groceries,Transaction authorized for customer 1071 at 01:40
+50841,1143,2026-03-13 07:09:00,1659.31,GBP,Netflix,Dining,Transaction authorized for customer 1143 at 07:09
+50842,1036,2026-01-23 23:24:00,2526.68,GBP,Apple Store,Electronics,Transaction authorized for customer 1036 at 23:24
+50843,1062,2026-05-27 04:27:00,4707.18,GBP,British Airways,Electronics,Transaction authorized for customer 1062 at 04:27
+50844,1139,2026-02-03 06:41:00,674.25,GBP,Apple Store,Entertainment,Transaction authorized for customer 1139 at 06:41
+50845,1080,2026-06-26 22:57:00,2541.65,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1080 at 22:57
+50846,1198,2026-02-07 20:59:00,2740.58,GBP,Sainsbury's,Travel,Transaction authorized for customer 1198 at 20:59
+50847,1018,2026-05-23 17:46:00,576.38,GBP,British Airways,Entertainment,Transaction authorized for customer 1018 at 17:46
+50848,1187,2026-01-08 10:56:00,4718.61,GBP,Netflix,Travel,Transaction authorized for customer 1187 at 10:56
+50849,1114,2026-07-10 20:59:00,3581.6,GBP,Sainsbury's,Entertainment,Transaction authorized for customer 1114 at 20:59
+50850,1028,2026-02-03 05:01:00,3698.46,GBP,Uber,Utilities,Transaction authorized for customer 1028 at 05:01
+50851,1146,2026-06-06 07:38:00,1128.0,GBP,Amazon UK,Travel,Transaction authorized for customer 1146 at 07:38
+50852,1021,2026-06-26 15:08:00,2437.52,GBP,Shell,Dining,Transaction authorized for customer 1021 at 15:08
+50853,1167,2026-04-06 05:54:00,1880.71,GBP,Shell,Entertainment,Transaction authorized for customer 1167 at 05:54
+50854,1042,2026-02-19 07:02:00,1983.14,GBP,Amazon UK,Travel,Transaction authorized for customer 1042 at 07:02
+50855,1106,2026-02-26 23:42:00,4793.01,GBP,Apple Store,Groceries,Transaction authorized for customer 1106 at 23:42
+50856,1046,2026-04-23 19:31:00,3336.91,GBP,Shell,Entertainment,Transaction authorized for customer 1046 at 19:31
+50857,1110,2026-04-14 01:38:00,3567.02,GBP,Netflix,Dining,Transaction authorized for customer 1110 at 01:38
+50858,1081,2026-04-11 19:47:00,2774.95,GBP,Amazon UK,Utilities,Transaction authorized for customer 1081 at 19:47
+50859,1028,2026-04-26 14:52:00,4257.48,GBP,Apple Store,Utilities,Transaction authorized for customer 1028 at 14:52
+50860,1138,2026-04-12 23:02:00,2705.96,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1138 at 23:02
+50861,1075,2026-04-23 12:56:00,1478.83,GBP,Uber,Electronics,Transaction authorized for customer 1075 at 12:56
+50862,1043,2026-04-19 09:39:00,4457.51,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1043 at 09:39
+50863,1166,2026-04-26 02:46:00,2429.44,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1166 at 02:46
+50864,1179,2026-05-20 04:25:00,2007.23,GBP,Shell,Groceries,Transaction authorized for customer 1179 at 04:25
+50865,1046,2026-04-27 18:57:00,3457.0,GBP,Apple Store,Electronics,Transaction authorized for customer 1046 at 18:57
+50866,1024,2026-03-06 10:44:00,3146.47,GBP,Sainsbury's,Dining,Transaction authorized for customer 1024 at 10:44
+50867,1188,2026-02-01 02:07:00,3425.93,GBP,British Airways,Groceries,Transaction authorized for customer 1188 at 02:07
+50868,1135,2026-07-01 12:46:00,3837.2,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1135 at 12:46
+50869,1141,2026-04-08 01:49:00,830.86,GBP,British Airways,Utilities,Transaction authorized for customer 1141 at 01:49
+50870,1169,2026-08-09 04:10:00,4214.1,GBP,Sainsbury's,Dining,Transaction authorized for customer 1169 at 04:10
+50871,1014,2026-04-18 09:19:00,3541.96,GBP,Shell,Travel,Transaction authorized for customer 1014 at 09:19
+50872,1161,2026-02-16 03:57:00,640.29,GBP,Apple Store,Groceries,Transaction authorized for customer 1161 at 03:57
+50873,1160,2026-07-15 08:00:00,2225.77,GBP,Shell,Utilities,Transaction authorized for customer 1160 at 08:00
+50874,1002,2026-06-05 15:15:00,1053.8,GBP,Shell,Electronics,Transaction authorized for customer 1002 at 15:15
+50875,1105,2026-04-24 02:38:00,2911.49,GBP,Apple Store,Utilities,Transaction authorized for customer 1105 at 02:38
+50876,1072,2026-06-08 20:35:00,3978.04,GBP,Apple Store,Groceries,Transaction authorized for customer 1072 at 20:35
+50877,1048,2026-02-07 01:41:00,1694.37,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1048 at 01:41
+50878,1171,2026-05-28 19:19:00,1607.56,GBP,Tesco,Groceries,Transaction authorized for customer 1171 at 19:19
+50879,1028,2026-04-17 05:10:00,3260.46,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1028 at 05:10
+50880,1192,2026-05-29 11:59:00,176.23,GBP,Uber,Travel,Transaction authorized for customer 1192 at 11:59
+50881,1095,2026-04-08 02:48:00,2073.95,GBP,Tesco,Travel,Transaction authorized for customer 1095 at 02:48
+50882,1121,2026-02-04 03:44:00,4168.48,GBP,British Airways,Utilities,Transaction authorized for customer 1121 at 03:44
+50883,1106,2026-05-15 06:44:00,1015.87,GBP,Amazon UK,Groceries,Transaction authorized for customer 1106 at 06:44
+50884,1147,2026-07-06 20:33:00,4787.9,GBP,Shell,Dining,Transaction authorized for customer 1147 at 20:33
+50885,1177,2026-06-04 22:18:00,2072.64,GBP,British Airways,Travel,Transaction authorized for customer 1177 at 22:18
+50886,1135,2026-05-28 19:22:00,4496.64,GBP,Shell,Utilities,Transaction authorized for customer 1135 at 19:22
+50887,1187,2026-06-11 15:31:00,3919.18,GBP,Apple Store,Dining,Transaction authorized for customer 1187 at 15:31
+50888,1075,2026-02-19 00:07:00,118.78,GBP,Tesco,Dining,Transaction authorized for customer 1075 at 00:07
+50889,1054,2026-07-24 19:26:00,2009.56,GBP,British Airways,Travel,Transaction authorized for customer 1054 at 19:26
+50890,1144,2026-07-26 20:13:00,57.26,GBP,Apple Store,Dining,Transaction authorized for customer 1144 at 20:13
+50891,1073,2026-03-07 02:19:00,1458.13,GBP,British Airways,Groceries,Transaction authorized for customer 1073 at 02:19
+50892,1030,2026-06-25 10:21:00,1922.35,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1030 at 10:21
+50893,1050,2026-03-26 10:59:00,3262.31,GBP,Shell,Groceries,Transaction authorized for customer 1050 at 10:59
+50894,1166,2026-02-04 15:09:00,3042.85,GBP,British Airways,Electronics,Transaction authorized for customer 1166 at 15:09
+50895,1106,2026-07-10 01:53:00,2528.4,GBP,British Airways,Utilities,Transaction authorized for customer 1106 at 01:53
+50896,1138,2026-01-05 06:36:00,3325.43,GBP,British Airways,Groceries,Transaction authorized for customer 1138 at 06:36
+50897,1039,2026-03-13 00:21:00,4770.59,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1039 at 00:21
+50898,1156,2026-04-10 05:38:00,568.9,GBP,Uber,Dining,Transaction authorized for customer 1156 at 05:38
+50899,1081,2026-07-01 01:17:00,2008.73,GBP,Shell,Entertainment,Transaction authorized for customer 1081 at 01:17
+50900,1096,2026-04-26 09:13:00,2547.92,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1096 at 09:13
+50901,1096,2026-07-20 01:49:00,982.17,GBP,Tesco,Electronics,Transaction authorized for customer 1096 at 01:49
+50902,1130,2026-01-07 15:57:00,2426.51,GBP,Apple Store,Travel,Transaction authorized for customer 1130 at 15:57
+50903,1124,2026-07-07 16:19:00,3761.9,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1124 at 16:19
+50904,1133,2026-06-23 04:13:00,3514.86,GBP,Shell,Electronics,Transaction authorized for customer 1133 at 04:13
+50905,1183,2026-05-14 03:00:00,1509.98,GBP,Amazon UK,Dining,Transaction authorized for customer 1183 at 03:00
+50906,1153,2026-01-23 10:29:00,4312.83,GBP,Tesco,Utilities,Transaction authorized for customer 1153 at 10:29
+50907,1197,2026-06-18 23:19:00,111.47,GBP,Uber,Dining,Transaction authorized for customer 1197 at 23:19
+50908,1054,2026-03-24 06:12:00,1391.64,GBP,British Airways,Electronics,Transaction authorized for customer 1054 at 06:12
+50909,1172,2026-01-31 08:09:00,765.96,GBP,Tesco,Groceries,Transaction authorized for customer 1172 at 08:09
+50910,1160,2026-05-24 16:06:00,1003.88,GBP,British Airways,Utilities,Transaction authorized for customer 1160 at 16:06
+50911,1082,2026-03-11 04:45:00,3899.9,GBP,Apple Store,Entertainment,Transaction authorized for customer 1082 at 04:45
+50912,1019,2026-03-21 19:57:00,1644.54,GBP,Shell,Groceries,Transaction authorized for customer 1019 at 19:57
+50913,1034,2026-01-08 15:57:00,3276.97,GBP,Tesco,Electronics,Transaction authorized for customer 1034 at 15:57
+50914,1014,2026-01-23 13:25:00,870.12,GBP,Shell,Utilities,Transaction authorized for customer 1014 at 13:25
+50915,1092,2026-03-21 10:52:00,963.02,GBP,Tesco,Electronics,Transaction authorized for customer 1092 at 10:52
+50916,1146,2026-02-03 02:52:00,3891.89,GBP,Shell,Groceries,Transaction authorized for customer 1146 at 02:52
+50917,1117,2026-03-21 21:41:00,3445.27,GBP,Shell,Electronics,Transaction authorized for customer 1117 at 21:41
+50918,1060,2026-02-27 04:55:00,4344.41,GBP,Uber,Travel,Transaction authorized for customer 1060 at 04:55
+50919,1101,2026-02-16 22:58:00,3226.96,GBP,British Airways,Electronics,Transaction authorized for customer 1101 at 22:58
+50920,1125,2026-01-08 02:30:00,549.72,GBP,Shell,Electronics,Transaction authorized for customer 1125 at 02:30
+50921,1044,2026-03-14 11:38:00,2788.25,GBP,Tesco,Electronics,Transaction authorized for customer 1044 at 11:38
+50922,1183,2026-07-23 03:20:00,2698.44,GBP,Tesco,Travel,Transaction authorized for customer 1183 at 03:20
+50923,1137,2026-04-29 12:37:00,2006.66,GBP,Apple Store,Utilities,Transaction authorized for customer 1137 at 12:37
+50924,1041,2026-05-04 12:04:00,1654.11,GBP,Netflix,Electronics,Transaction authorized for customer 1041 at 12:04
+50925,1146,2026-07-21 10:34:00,3367.31,GBP,Sainsbury's,Dining,Transaction authorized for customer 1146 at 10:34
+50926,1172,2026-01-20 23:59:00,3453.48,GBP,Shell,Groceries,Transaction authorized for customer 1172 at 23:59
+50927,1152,2026-06-02 14:20:00,2693.29,GBP,Shell,Entertainment,Transaction authorized for customer 1152 at 14:20
+50928,1079,2026-04-14 02:38:00,529.64,GBP,Netflix,Travel,Transaction authorized for customer 1079 at 02:38
+50929,1127,2026-06-15 21:03:00,441.36,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1127 at 21:03
+50930,1194,2026-06-12 00:48:00,713.75,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1194 at 00:48
+50931,1137,2026-03-16 12:39:00,2804.02,GBP,Apple Store,Entertainment,Transaction authorized for customer 1137 at 12:39
+50932,1175,2026-03-23 09:36:00,3853.1,GBP,Uber,Electronics,Transaction authorized for customer 1175 at 09:36
+50933,1184,2026-03-30 02:37:00,41.86,GBP,Netflix,Entertainment,Transaction authorized for customer 1184 at 02:37
+50934,1076,2026-01-16 11:57:00,2663.22,GBP,Amazon UK,Groceries,Transaction authorized for customer 1076 at 11:57
+50935,1181,2026-05-24 11:07:00,4177.4,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1181 at 11:07
+50936,1111,2026-06-29 18:25:00,3033.23,GBP,Netflix,Electronics,Transaction authorized for customer 1111 at 18:25
+50937,1098,2026-04-22 17:13:00,3213.91,GBP,Shell,Entertainment,Transaction authorized for customer 1098 at 17:13
+50938,1049,2026-05-23 12:53:00,4483.93,GBP,Netflix,Entertainment,Transaction authorized for customer 1049 at 12:53
+50939,1074,2026-06-21 04:08:00,58.74,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1074 at 04:08
+50940,1185,2026-05-05 21:27:00,4728.69,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1185 at 21:27
+50941,1036,2026-06-14 13:55:00,2213.1,GBP,Netflix,Utilities,Transaction authorized for customer 1036 at 13:55
+50942,1047,2026-04-27 16:27:00,2678.56,GBP,Shell,Electronics,Transaction authorized for customer 1047 at 16:27
+50943,1091,2026-02-27 05:27:00,2933.17,GBP,Shell,Dining,Transaction authorized for customer 1091 at 05:27
+50944,1061,2026-07-02 16:17:00,1994.04,GBP,British Airways,Groceries,Transaction authorized for customer 1061 at 16:17
+50945,1010,2026-05-26 15:45:00,1789.18,GBP,Shell,Dining,Transaction authorized for customer 1010 at 15:45
+50946,1021,2026-02-06 23:46:00,2554.26,GBP,Uber,Electronics,Transaction authorized for customer 1021 at 23:46
+50947,1133,2026-01-21 16:56:00,2959.82,GBP,Apple Store,Electronics,Transaction authorized for customer 1133 at 16:56
+50948,1162,2026-07-09 21:42:00,381.0,GBP,Uber,Utilities,Transaction authorized for customer 1162 at 21:42
+50949,1014,2026-03-29 17:49:00,54.77,GBP,Shell,Utilities,Transaction authorized for customer 1014 at 17:49
+50950,1121,2026-05-27 23:21:00,2043.38,GBP,Uber,Travel,Transaction authorized for customer 1121 at 23:21
+50951,1043,2026-01-10 22:59:00,2899.54,GBP,Uber,Dining,Transaction authorized for customer 1043 at 22:59
+50952,1145,2026-03-08 01:40:00,2296.15,GBP,Sainsbury's,Utilities,Transaction authorized for customer 1145 at 01:40
+50953,1014,2026-06-18 09:51:00,3576.95,GBP,Amazon UK,Travel,Transaction authorized for customer 1014 at 09:51
+50954,1125,2026-01-22 04:32:00,375.09,GBP,Uber,Travel,Transaction authorized for customer 1125 at 04:32
+50955,1034,2026-06-07 08:17:00,4160.97,GBP,Amazon UK,Dining,Transaction authorized for customer 1034 at 08:17
+50956,1029,2026-06-04 05:58:00,2871.11,GBP,Sainsbury's,Dining,Transaction authorized for customer 1029 at 05:58
+50957,1115,2026-04-05 05:16:00,3795.8,GBP,Apple Store,Electronics,Transaction authorized for customer 1115 at 05:16
+50958,1047,2026-07-24 16:55:00,162.91,GBP,Tesco,Entertainment,Transaction authorized for customer 1047 at 16:55
+50959,1153,2026-07-30 04:53:00,2406.61,GBP,Netflix,Electronics,Transaction authorized for customer 1153 at 04:53
+50960,1061,2026-06-19 14:46:00,3093.14,GBP,Apple Store,Utilities,Transaction authorized for customer 1061 at 14:46
+50961,1188,2026-08-04 11:03:00,3115.86,GBP,Tesco,Groceries,Transaction authorized for customer 1188 at 11:03
+50962,1043,2026-04-29 12:30:00,1463.38,GBP,Apple Store,Electronics,Transaction authorized for customer 1043 at 12:30
+50963,1175,2026-06-30 12:30:00,1275.58,GBP,Netflix,Groceries,Transaction authorized for customer 1175 at 12:30
+50964,1074,2026-07-24 14:24:00,3291.5,GBP,Amazon UK,Groceries,Transaction authorized for customer 1074 at 14:24
+50965,1137,2026-06-13 11:54:00,2095.58,GBP,Uber,Travel,Transaction authorized for customer 1137 at 11:54
+50966,1070,2026-03-10 03:16:00,3174.43,GBP,Netflix,Electronics,Transaction authorized for customer 1070 at 03:16
+50967,1198,2026-06-22 23:15:00,3562.08,GBP,Apple Store,Utilities,Transaction authorized for customer 1198 at 23:15
+50968,1087,2026-06-23 22:11:00,1521.08,GBP,Amazon UK,Dining,Transaction authorized for customer 1087 at 22:11
+50969,1003,2026-08-01 02:00:00,1996.03,GBP,Tesco,Dining,Transaction authorized for customer 1003 at 02:00
+50970,1115,2026-03-31 07:46:00,1375.78,GBP,Apple Store,Groceries,Transaction authorized for customer 1115 at 07:46
+50971,1007,2026-06-08 02:03:00,4551.91,GBP,Apple Store,Utilities,Transaction authorized for customer 1007 at 02:03
+50972,1164,2026-02-01 22:07:00,421.26,GBP,Sainsbury's,Electronics,Transaction authorized for customer 1164 at 22:07
+50973,1169,2026-07-15 20:36:00,3896.01,GBP,Sainsbury's,Groceries,Transaction authorized for customer 1169 at 20:36
+50974,1179,2026-02-17 08:18:00,2266.07,GBP,Tesco,Dining,Transaction authorized for customer 1179 at 08:18
+50975,1117,2026-03-12 13:44:00,4381.69,GBP,British Airways,Travel,Transaction authorized for customer 1117 at 13:44
+50976,1042,2026-07-19 02:17:00,3769.52,GBP,Netflix,Electronics,Transaction authorized for customer 1042 at 02:17
+50977,1086,2026-01-16 08:52:00,1285.46,GBP,Shell,Groceries,Transaction authorized for customer 1086 at 08:52
+50978,1126,2026-02-21 19:25:00,867.5,GBP,Shell,Groceries,Transaction authorized for customer 1126 at 19:25
+50979,1037,2026-05-19 13:13:00,2978.7,GBP,Tesco,Electronics,Transaction authorized for customer 1037 at 13:13
+50980,1184,2026-03-08 03:02:00,355.98,GBP,Uber,Electronics,Transaction authorized for customer 1184 at 03:02
+50981,1005,2026-05-08 04:41:00,3106.53,GBP,Amazon UK,Dining,Transaction authorized for customer 1005 at 04:41
+50982,1100,2026-03-10 04:44:00,1601.36,GBP,Netflix,Utilities,Transaction authorized for customer 1100 at 04:44
+50983,1001,2026-05-12 22:49:00,2381.07,GBP,Netflix,Electronics,Transaction authorized for customer 1001 at 22:49
+50984,1187,2026-07-19 02:34:00,1097.29,GBP,Netflix,Dining,Transaction authorized for customer 1187 at 02:34
+50985,1200,2026-05-04 03:36:00,2597.39,GBP,British Airways,Travel,Transaction authorized for customer 1200 at 03:36
+50986,1175,2026-03-19 12:03:00,3067.44,GBP,Tesco,Travel,Transaction authorized for customer 1175 at 12:03
+50987,1137,2026-08-07 10:05:00,4080.13,GBP,Uber,Dining,Transaction authorized for customer 1137 at 10:05
+50988,1052,2026-02-15 17:02:00,4692.52,GBP,Apple Store,Travel,Transaction authorized for customer 1052 at 17:02
+50989,1179,2026-04-10 03:40:00,3341.66,GBP,Shell,Groceries,Transaction authorized for customer 1179 at 03:40
+50990,1162,2026-04-23 23:12:00,680.87,GBP,Apple Store,Groceries,Transaction authorized for customer 1162 at 23:12
+50991,1185,2026-06-01 07:31:00,1887.05,GBP,Uber,Electronics,Transaction authorized for customer 1185 at 07:31
+50992,1137,2026-08-02 14:01:00,182.06,GBP,Amazon UK,Travel,Transaction authorized for customer 1137 at 14:01
+50993,1185,2026-01-11 12:07:00,1028.61,GBP,Shell,Dining,Transaction authorized for customer 1185 at 12:07
+50994,1138,2026-02-08 23:37:00,1131.9,GBP,Tesco,Groceries,Transaction authorized for customer 1138 at 23:37
+50995,1189,2026-02-06 15:41:00,94.91,GBP,Amazon UK,Entertainment,Transaction authorized for customer 1189 at 15:41
+50996,1180,2026-06-16 04:00:00,837.48,GBP,Amazon UK,Travel,Transaction authorized for customer 1180 at 04:00
+50997,1025,2026-04-27 19:10:00,4051.87,GBP,Tesco,Groceries,Transaction authorized for customer 1025 at 19:10
+50998,1030,2026-05-08 19:51:00,2986.76,GBP,Tesco,Entertainment,Transaction authorized for customer 1030 at 19:51
+50999,1110,2026-03-28 23:43:00,1951.24,GBP,Tesco,Dining,Transaction authorized for customer 1110 at 23:43
+51000,1148,2026-05-20 04:20:00,4057.08,GBP,Apple Store,Groceries,Transaction authorized for customer 1148 at 04:20
